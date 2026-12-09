@@ -233,6 +233,65 @@ article tr:nth-child(even) td{background:#F8FAFC}
 <script src="/signup.js?v=8" defer></script>
 <style>.dp-foto{margin:18px 0 24px}.dp-foto img{width:100%;height:auto;border-radius:14px;display:block;background:#E6F1FB}.dp-foto figcaption{font-size:13px;color:#5C6B7A;margin-top:6px;line-height:1.45}.dp-foto figcaption a{color:#5C6B7A;text-decoration:underline}.dp-hero{margin:0 0 24px}@media(max-width:600px){.dp-hero img{height:180px;object-fit:cover}}</style>
 <meta name="robots" content="max-image-preview:large">
+<style>
+.h-by{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:#CFE3EE;margin-top:14px;position:relative}.h-by b{color:#fff}
+.av{width:28px;height:28px;border-radius:50%;background:#00B8D4;color:#1A2332;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:2px solid #1A2332;font-size:12px}.av2{background:#F4A236;margin-left:-12px;margin-right:4px}
+article{max-width:820px}
+.ka{background:linear-gradient(135deg,#1A2332,#0077A8);color:#fff;border-radius:20px;padding:26px 26px 22px;margin:0 0 20px}
+.ka-l{font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 14px;color:#CFE3EE}
+.ka-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.ka-g div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px}
+.ka-g b{display:block;font-size:26px;color:#F4A236;font-family:'Playfair Display',Georgia,serif}
+.ka-g span{font-size:14px;color:#E2F2F8;line-height:1.4}
+.ka>p:last-child{margin:0;font-size:16px;line-height:1.6;color:#F1F8FB}.ka b{color:#fff}.ka-g b{color:#F4A236}
+.toc3{background:#fff;border:1px solid #CFE3EE;border-left:5px solid #0077A8;border-radius:16px;margin:0 0 28px}
+.toc3 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;font-weight:700;font-size:15px;color:#0077A8}
+.toc3 summary::-webkit-details-marker{display:none}
+.toc3 summary em{font-style:normal;font-weight:600;font-size:13px;color:#5C6B7A;display:flex;align-items:center;gap:8px}
+.toc3 summary em::after{content:'';width:9px;height:9px;border-right:2px solid #0077A8;border-bottom:2px solid #0077A8;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+.toc3[open] summary em::after{transform:rotate(225deg);margin-top:4px}
+.toc3 div{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 20px 18px}
+.toc3 a{display:flex;align-items:center;gap:8px;background:#F1F8FB;border:1px solid #CFE3EE;color:#1A2332;font-weight:600;font-size:14px;padding:8px 12px 8px 8px;border-radius:12px;text-decoration:none}
+.toc3 a b{flex:0 0 22px;height:22px;border-radius:50%;background:#0077A8;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.toc3 a:hover{background:#E0F0F7}
+.fd-legend{font-size:13px;color:#5C6B7A;margin:-4px 0 12px;display:flex;align-items:center;gap:6px}.hl-dot{width:12px;height:12px;border-radius:4px;background:#FFF4E0;border:2px solid #F4A236;display:inline-block}
+.fd-cal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 18px}
+.fd-c{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:12px 14px}
+.fd-c.hl{background:#FFF8EC;border-color:#F4C99B}
+.fd-d{flex:0 0 54px;height:54px;border-radius:12px;background:#0077A8;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.fd-c.hl .fd-d{background:#F4A236;color:#1A2332}
+.fd-d b{font-size:21px;font-family:'Playfair Display',Georgia,serif}.fd-d span{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;margin-top:3px}
+.fd-n{margin:0!important;font-weight:700;color:#1A2332;font-size:15px;line-height:1.3}.fd-w{margin:2px 0 0!important;font-size:13px;color:#5C6B7A;line-height:1.35}
+.fd-note{background:#F1F8FB;border-radius:14px;padding:14px 18px;margin:0 0 32px}.fd-note p{margin:0;font-size:14.5px;line-height:1.6}
+.fd-lw{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 10px}
+.fd-lw div{background:linear-gradient(160deg,#0077A8,#1E3A8A);color:#fff;border-radius:16px;padding:16px 14px;text-align:center}
+.fd-lw b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1;color:#F4A236}.fd-lw span{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#CFE3EE}
+.fd-lw p{margin:10px 0 2px!important;font-size:13px;font-weight:700;color:#fff}.fd-lw em{font-style:normal;font-size:13px;color:#CFE3EE}
+.fd-small{font-size:14px;color:#5C6B7A;line-height:1.6;margin-bottom:32px}
+.fd-school{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 10px}
+.fd-school div{background:#fff;border:1px solid #E2E8F0;border-left:4px solid #2A8E4F;border-radius:12px;padding:12px 14px}
+.fd-school b{display:block;color:#1A2332;font-size:15px}.fd-school span{font-size:14px;color:#5C6B7A}
+.fd-sec{margin-top:40px}
+.fd-ev{background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:20px 22px 6px;margin:0 0 16px;border-top:5px solid var(--c)}
+.fd-ev h2{margin:4px 0 10px!important;font-size:24px}
+.fd-pill{display:inline-block;margin:0!important;background:#F1F5F9;color:#1A2332;font-weight:700;font-size:13px;border-radius:100px;padding:5px 12px}
+.fd-tip{background:#ECF8F1;border-radius:12px;padding:12px 16px;margin:0 0 14px}.fd-tip p{margin:0;font-size:14.5px;line-height:1.6}
+.fd-links{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.fd-links a{display:block;background:#F1F8FB;border:1px solid #CFE3EE;border-radius:12px;padding:12px;text-decoration:none}.fd-links b{display:block;color:#0077A8;font-size:15px}.fd-links span{font-size:13px;color:#5C6B7A}
+.fd-isl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 16px}
+.fd-isl>div{border-radius:16px;padding:16px 18px;border:1px solid #E2E8F0}.fd-isl .aru{background:#EEF6FF}.fd-isl .bon{background:#FFF8EC}
+.fd-isl-t{font-weight:700;font-size:17px;margin:0 0 8px!important;color:#1A2332}.fd-isl p{font-size:14px;line-height:1.5;margin:0 0 8px}.fd-isl p b{display:block;color:#1A2332}
+.fd-words{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}
+.fd-words div{background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:12px}.fd-words b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:17px;color:#0077A8;line-height:1.25}.fd-words span{font-size:13px;color:#5C6B7A}
+.fd-faq details{background:#fff;border:1px solid #E2E8F0;border-radius:14px;margin:0 0 10px;padding:0 18px}
+.fd-faq summary{cursor:pointer;font-weight:700;color:#1A2332;padding:16px 26px 16px 0;list-style:none;position:relative;font-size:16px}.fd-faq summary::-webkit-details-marker{display:none}
+.fd-faq summary::after{content:'+';position:absolute;right:0;top:12px;font-size:22px;color:#0077A8}.fd-faq details[open] summary::after{content:'–'}
+.fd-faq p{margin:0 0 16px;font-size:15px;line-height:1.65}
+@media(max-width:700px){.ka{border-radius:16px;padding:20px 18px}.ka-g{grid-template-columns:1fr}.ka-g div{display:flex;gap:12px;align-items:baseline}.ka-g b{font-size:22px;min-width:76px}
+.h-by .dot,.h-by span:last-child{display:none}
+.toc3 div{padding:0 14px 14px}.toc3 a{font-size:13px}
+.fd-cal{grid-template-columns:1fr}.fd-lw{grid-template-columns:1fr 1fr}.fd-school{grid-template-columns:1fr}.fd-links{grid-template-columns:1fr}.fd-isl{grid-template-columns:1fr}.fd-words{grid-template-columns:1fr 1fr}.fd-ev{padding:16px 16px 4px}.fd-ev h2{font-size:21px}}
+</style>
 </head>
 <body>
 <nav class="nav dpn" aria-label="Hoofdmenu">
@@ -256,142 +315,61 @@ article tr:nth-child(even) td{background:#F8FAFC}
   <div class="hero-tag">Cultuur</div>
   <h1>Feestdagen op Curaçao 2027</h1>
   <p>Alle vrije dagen, feesten en herdenkingen van het jaar, met de Papiamentse namen. Plus Aruba en Bonaire.</p>
-  <div class="hero-meta">9 december 2026 &middot; 8 min lezen &middot; Door Riley en Mirjela, van Kòrsou</div>
+  <div class="h-by"><span class="av">R</span><span class="av av2">M</span><span>Door <b>Riley en Mirjela</b>, twee locals van Kòrsou</span><span class="dot">&bull;</span><span>9 december 2026</span></div>
 </div>
 
 <article data-dsu-ab="1" data-dsu-onderwerp="feestdagen" data-dsu-title="&#127881; Elke dinsdagavond een eilandtip van twee locals" data-dsu-sub="Met woorden die je op Curaçao echt hoort, en wat er rond de feestdagen gebeurt. Plus direct onze gratis woordenlijst met 250+ woorden.">
 
-<p><strong>Kort antwoord:</strong> Curaçao heeft in 2027 veertien officiële vrije dagen. De grootste feesten van het jaar zijn <strong>carnaval</strong> (Gran Marcha op zondag 7 februari) en de oogstoptocht <strong>Seú</strong> op Paasmaandag 29 maart. Op <strong>2 juli</strong> viert het eiland Dia di Himno i Bandera, en op <strong>10 oktober</strong> Dia di Pais Kòrsou.</p>
-
-<p>Op een vrije dag zijn veel winkels en supermarkten dicht of korter open. Ga je naar het eiland? Kijk dan even in deze lijst, zodat je niet voor een dichte deur staat. Hieronder lees je per maand wat er gevierd wordt, en welke Papiamentse woorden erbij horen.</p>
-
-<div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:18px 22px;margin:0 0 28px">
-  <p style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#5C6B7A;margin-bottom:10px">Inhoudsopgave</p>
-  <ol style="margin:0 0 0 18px;padding:0">
-    <li style="margin-bottom:6px"><a href="#kort" style="color:#006A96;text-decoration:none;font-size:14px">Alle vrije dagen van 2027</a></li>
-    <li style="margin-bottom:6px"><a href="#lange-weekenden" style="color:#006A96;text-decoration:none;font-size:14px">Lange weekenden in 2027</a></li>
-    <li style="margin-bottom:6px"><a href="#schoolvakanties" style="color:#006A96;text-decoration:none;font-size:14px">Schoolvakanties op Curaçao</a></li>
-    <li style="margin-bottom:6px"><a href="#jan-feb" style="color:#006A96;text-decoration:none;font-size:14px">Januari en februari: Aña Nobo en carnaval</a></li>
-    <li style="margin-bottom:6px"><a href="#seu" style="color:#006A96;text-decoration:none;font-size:14px">Maart: Pasen en Seú</a></li>
-    <li style="margin-bottom:6px"><a href="#april-mei" style="color:#006A96;text-decoration:none;font-size:14px">April en mei: Koningsdag, 1 mei en Hemelvaart</a></li>
-    <li style="margin-bottom:6px"><a href="#bandera" style="color:#006A96;text-decoration:none;font-size:14px">2 juli: Dia di Himno i Bandera</a></li>
-    <li style="margin-bottom:6px"><a href="#tula" style="color:#006A96;text-decoration:none;font-size:14px">17 augustus: Tula en de vrijheidsstrijd</a></li>
-    <li style="margin-bottom:6px"><a href="#jazz" style="color:#006A96;text-decoration:none;font-size:14px">Eind augustus: Curaçao North Sea Jazz</a></li>
-    <li style="margin-bottom:6px"><a href="#dia-di-pais" style="color:#006A96;text-decoration:none;font-size:14px">10 oktober: Dia di Pais Kòrsou</a></li>
-    <li style="margin-bottom:6px"><a href="#nov-dec" style="color:#006A96;text-decoration:none;font-size:14px">November en december: Sinterklaas, kerst en oud en nieuw</a></li>
-    <li style="margin-bottom:6px"><a href="#aruba-bonaire" style="color:#006A96;text-decoration:none;font-size:14px">Feestdagen op Aruba en Bonaire</a></li>
-    <li style="margin-bottom:6px"><a href="#woorden" style="color:#006A96;text-decoration:none;font-size:14px">De Papiamentse namen van de feestdagen</a></li>
-    <li style="margin-bottom:6px"><a href="#faq" style="color:#006A96;text-decoration:none;font-size:14px">Veelgestelde vragen</a></li>
-  </ol>
-</div>
-
+<div class="ka"><p class="ka-l">Kort antwoord</p><div class="ka-g"><div><b>14</b><span>vrije dagen op Curaçao in 2027</span></div><div><b>4</b><span>lange weekenden om omheen te plannen</span></div><div><b>29 mrt</b><span>Seú, de oogstoptocht op Paasmaandag</span></div></div><p>De grootste feesten zijn <b>carnaval</b> (Gran Marcha op zondag 7 februari) en <b>Seú</b>. Op <b>2 juli</b> is Dia di Himno i Bandera, op <b>10 oktober</b> Dia di Pais Kòrsou. Op vrije dagen zijn veel winkels en supermarkten dicht of korter open.</p></div>
+<details class="toc3"><summary><span>📖 In dit artikel</span><em>14 onderdelen</em></summary><div><a href="#kort"><b>1</b>Alle vrije dagen</a><a href="#lange-weekenden"><b>2</b>Lange weekenden</a><a href="#schoolvakanties"><b>3</b>Schoolvakanties</a><a href="#jan-feb"><b>4</b>Carnaval</a><a href="#seu"><b>5</b>Pasen en Seú</a><a href="#april-mei"><b>6</b>Koningsdag en mei</a><a href="#bandera"><b>7</b>Dia di Himno i Bandera</a><a href="#tula"><b>8</b>Tula, 17 augustus</a><a href="#jazz"><b>9</b>North Sea Jazz</a><a href="#dia-di-pais"><b>10</b>Dia di Pais Kòrsou</a><a href="#nov-dec"><b>11</b>Sinterklaas tot oud en nieuw</a><a href="#aruba-bonaire"><b>12</b>Aruba en Bonaire</a><a href="#woorden"><b>13</b>Papiamentse namen</a><a href="#faq"><b>14</b>Veelgestelde vragen</a></div></details>
 <figure class="dp-foto"><img src="/images/foto/feestdagen-curacao-karnaval.webp" srcset="/images/foto/feestdagen-curacao-karnaval-600.webp 600w, /images/foto/feestdagen-curacao-karnaval-800.webp 800w, /images/foto/feestdagen-curacao-karnaval.webp 1200w" sizes="(max-width: 720px) 92vw, 680px" width="1200" height="800" alt="Kleurrijk beschilderde carnavalswagens met stippen en krullen tijdens carnaval op Curaçao" fetchpriority="high" decoding="async"><figcaption>Beschilderde wagens tijdens carnaval 2024 op Curaçao. Foto: <a href="https://commons.wikimedia.org/wiki/File:Foto_Curacao_Karnaval_2024.jpg" target="_blank" rel="noopener">Edgaari</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, bijgesneden</figcaption></figure>
 
 <h2 id="kort">Alle vrije dagen op Curaçao in 2027</h2>
-<table class="cal">
-  <tr><th>Datum</th><th>Feestdag</th><th>Goed om te weten</th></tr>
-  <tr><td>vr 1 januari</td><td>Nieuwjaar</td><td>Aña Nobo</td></tr>
-  <tr><td>ma 8 februari</td><td>Carnavalsmaandag</td><td>Na de Gran Marcha van zondag 7 februari</td></tr>
-  <tr><td>vr 26 maart</td><td>Goede Vrijdag</td><td></td></tr>
-  <tr><td>zo 28 en ma 29 maart</td><td>Pasen en Paasmaandag</td><td>Op Paasmaandag is de Seú-optocht</td></tr>
-  <tr><td>di 27 april</td><td>Koningsdag</td><td></td></tr>
-  <tr><td>za 1 mei</td><td>Dag van de Arbeid</td><td></td></tr>
-  <tr><td>do 6 mei</td><td>Hemelvaartsdag</td><td></td></tr>
-  <tr><td>zo 16 mei</td><td>Pinksteren</td><td></td></tr>
-  <tr><td>vr 2 juli</td><td>Dia di Himno i Bandera</td><td>Dag van het volkslied en de vlag</td></tr>
-  <tr><td>zo 10 oktober</td><td>Dia di Pais Kòrsou</td><td>Curaçao werd in 2010 een eigen land</td></tr>
-  <tr><td>wo 15 december</td><td>Koninkrijksdag</td><td></td></tr>
-  <tr><td>za 25 en zo 26 december</td><td>Kerst</td><td>Pasku</td></tr>
-  <tr><td>vr 31 december</td><td>Oudjaar</td><td>Geen hele vrije dag: werknemers zijn een paar uur eerder vrij</td></tr>
-</table>
+<p class="fd-legend"><span class="hl-dot"></span> Typisch Curaçao</p>
+<div class="fd-cal"><div class="fd-c"><div class="fd-d"><b>1</b><span>jan</span></div><div><p class="fd-n">Nieuwjaar</p><p class="fd-w">vrijdag &middot; Aña Nobo</p></div></div><div class="fd-c hl"><div class="fd-d"><b>8</b><span>feb</span></div><div><p class="fd-n">Carnavalsmaandag</p><p class="fd-w">maandag &middot; na de Gran Marcha</p></div></div><div class="fd-c"><div class="fd-d"><b>26</b><span>mrt</span></div><div><p class="fd-n">Goede Vrijdag</p><p class="fd-w">vrijdag</p></div></div><div class="fd-c"><div class="fd-d"><b>28</b><span>mrt</span></div><div><p class="fd-n">Pasen</p><p class="fd-w">zondag</p></div></div><div class="fd-c hl"><div class="fd-d"><b>29</b><span>mrt</span></div><div><p class="fd-n">Paasmaandag</p><p class="fd-w">maandag &middot; Seú-optocht</p></div></div><div class="fd-c"><div class="fd-d"><b>27</b><span>apr</span></div><div><p class="fd-n">Koningsdag</p><p class="fd-w">dinsdag</p></div></div><div class="fd-c"><div class="fd-d"><b>1</b><span>mei</span></div><div><p class="fd-n">Dag van de Arbeid</p><p class="fd-w">zaterdag</p></div></div><div class="fd-c"><div class="fd-d"><b>6</b><span>mei</span></div><div><p class="fd-n">Hemelvaartsdag</p><p class="fd-w">donderdag</p></div></div><div class="fd-c"><div class="fd-d"><b>16</b><span>mei</span></div><div><p class="fd-n">Pinksteren</p><p class="fd-w">zondag</p></div></div><div class="fd-c hl"><div class="fd-d"><b>2</b><span>jul</span></div><div><p class="fd-n">Dia di Himno i Bandera</p><p class="fd-w">vrijdag &middot; volkslied en vlag</p></div></div><div class="fd-c hl"><div class="fd-d"><b>10</b><span>okt</span></div><div><p class="fd-n">Dia di Pais Kòrsou</p><p class="fd-w">zondag &middot; sinds 2010</p></div></div><div class="fd-c"><div class="fd-d"><b>15</b><span>dec</span></div><div><p class="fd-n">Koninkrijksdag</p><p class="fd-w">woensdag</p></div></div><div class="fd-c"><div class="fd-d"><b>25</b><span>dec</span></div><div><p class="fd-n">Eerste Kerstdag</p><p class="fd-w">zaterdag &middot; Pasku</p></div></div><div class="fd-c"><div class="fd-d"><b>26</b><span>dec</span></div><div><p class="fd-n">Tweede Kerstdag</p><p class="fd-w">zondag</p></div></div></div>
+<div class="fd-note"><p><b>Goed om te weten.</b> Op oudjaarsavond (vr 31 december) zijn werknemers een paar uur eerder vrij. Moederdag (zo 9 mei) en Vaderdag (zo 6 juni) worden gevierd, maar zijn geen vrije dag. Valt een feestdag in het weekend, dan schuift hij meestal niet op. Alleen de Dag van de Arbeid verhuist naar de eerstvolgende werkdag als 1 mei op een zondag of op Koningsdag valt.</p></div>
 
-<p>Geen vrije dag, maar wel gevierd: <strong>Moederdag</strong> op zondag 9 mei en <strong>Vaderdag</strong> op zondag 6 juni.</p>
-
-<div class="info-box">
-  <h4>Let op</h4>
-  <p>Valt een feestdag in het weekend, dan schuift hij meestal niet op. Alleen de Dag van de Arbeid verhuist naar de eerstvolgende werkdag als 1 mei op een zondag of op Koningsdag valt. In 2027 valt 1 mei op een zaterdag.</p>
+<h2 id="lange-weekenden">Lange weekenden in 2027</h2>
+<div class="fd-lw">
+  <div><b>3</b><span>dagen</span><p>za 6 t/m ma 8 feb</p><em>Carnaval</em></div>
+  <div><b>4</b><span>dagen</span><p>vr 26 t/m ma 29 mrt</p><em>Pasen en Seú</em></div>
+  <div><b>4</b><span>dagen*</span><p>do 6 t/m zo 9 mei</p><em>Hemelvaart</em></div>
+  <div><b>3</b><span>dagen</span><p>vr 2 t/m zo 4 jul</p><em>Dia di Bandera</em></div>
 </div>
-
-<h2 id="lange-weekenden">Lange weekenden op Curaçao in 2027</h2>
-<p>Plan je een reis, of wil je weten wanneer de familie op het eiland vrij is? Dit zijn de lange weekenden van 2027:</p>
-<table class="cal">
-  <tr><th>Wanneer</th><th>Waarom</th><th>Dagen vrij</th></tr>
-  <tr><td>za 6 t/m ma 8 februari</td><td>Carnaval, met de Gran Marcha op zondag</td><td>3</td></tr>
-  <tr><td>vr 26 t/m ma 29 maart</td><td>Pasen, met de Seú op maandag</td><td>4</td></tr>
-  <tr><td>do 6 t/m zo 9 mei</td><td>Hemelvaart, met vrijdag 7 mei als brugdag</td><td>4 met 1 brugdag</td></tr>
-  <tr><td>vr 2 t/m zo 4 juli</td><td>Dia di Himno i Bandera</td><td>3</td></tr>
-</table>
-<p><strong>Tip voor een brugdag:</strong> Koningsdag valt op dinsdag 27 april. Wie maandag 26 april vrij neemt, heeft vier dagen achter elkaar vrij.</p>
+<p class="fd-small">* met vrijdag 7 mei als brugdag. <b>Nog een brugdag:</b> Koningsdag valt op dinsdag 27 april. Wie maandag 26 april vrij neemt, heeft vier dagen achter elkaar vrij.</p>
 
 <h2 id="schoolvakanties">Schoolvakanties op Curaçao in 2027</h2>
-<p>De schoolvakanties verschillen per schoolbestuur, dus check altijd het rooster van de school zelf. Volgens de roosters van onder meer VPCO en de Johan van Walbeeckschool zijn dit de grote vakanties in de eerste helft van 2027:</p>
-<ul>
-  <li><strong>Carnaval:</strong> rond maandag 8 februari (bij sommige scholen tot en met woensdag 10 februari)</li>
-  <li><strong>Paasvakantie:</strong> donderdag 25 maart tot en met vrijdag 2 april</li>
-  <li><strong>Koningsdag:</strong> dinsdag 27 april</li>
-  <li><strong>Mei:</strong> extra vrije dagen rond 1 mei en Hemelvaart (6 mei)</li>
-</ul>
+<div class="fd-school">
+  <div><b>Carnaval</b><span>rond ma 8 februari, bij sommige scholen t/m wo 10 februari</span></div>
+  <div><b>Paasvakantie</b><span>do 25 maart t/m vr 2 april</span></div>
+  <div><b>Koningsdag</b><span>di 27 april</span></div>
+  <div><b>Mei</b><span>extra vrije dagen rond 1 mei en Hemelvaart (6 mei)</span></div>
+</div>
+<p class="fd-small">De schoolvakanties verschillen per schoolbestuur. Deze data komen uit de roosters van onder meer VPCO en de Johan van Walbeeckschool. Check altijd het rooster van de school zelf.</p>
 
-<h2 id="jan-feb">Januari en februari: Aña Nobo en carnaval</h2>
-<p>Het jaar begint met <strong>Aña Nobo</strong>, nieuwjaar. Al op zaterdag 2 januari 2027 opent het carnavalsseizoen. Daarna volgen weken met tumba-muziek, optochten en feesten. Het hoogtepunt is de <strong>Gran Marcha</strong> op zondag 7 februari. De maandag daarna is een vrije dag, en op dinsdag 9 februari sluit de Despedida Grandi het seizoen af.</p>
-<p>Alle data, tijden en de route staan in ons blog over <a href="/blog/carnaval-curacao" style="color:#006A96;text-decoration:underline">Carnaval Curaçao 2027</a>.</p>
-
-<h2 id="seu">Maart: Pasen en Seú</h2>
-<p>Op Paasmaandag, <strong>maandag 29 maart 2027</strong>, is de <strong>Seú</strong>: de oogstoptocht van Curaçao. Duizenden mensen lopen mee in traditionele kleding, met hoofddoeken en manden, en dansen op de muziek van de seú. In 2026 deden er veertig groepen mee.</p>
-<p>Het feest komt uit de tijd van de slavernij. Na de oogst op de plantages werd er gedankt en gedanst. Volgens de organisatie is Seú inmiddels zelfs groter dan carnaval.</p>
-<p><strong>Waar kijk je naar Seú?</strong> De optocht begint in de ochtend aan de Rooseveltweg in Santa Maria, bij Tesoro Plaza. Hij trekt door Otrobanda en eindigt bij het gebouw van Aqualectra in Mundu Nobo, vlak bij Mangrove Beach. Ga op tijd, neem water en een pet mee, en zoek een plekje in de schaduw. Kijken is gratis.</p>
-<p><strong>Seú in Bandabou:</strong> een paar weken later is er vaak nog een tweede Seú-optocht in Bandabou, op het westen van het eiland. In 2025 was die op 4 mei. De datum voor 2027 zetten we hier zodra die bekend is.</p>
-
-<h2 id="april-mei">April en mei: Koningsdag, 1 mei en Hemelvaart</h2>
-<p><strong>Koningsdag</strong> op dinsdag 27 april is ook op Curaçao een vrije dag. Daarna volgen de <strong>Dag van de Arbeid</strong> (zaterdag 1 mei), <strong>Hemelvaartsdag</strong> (donderdag 6 mei) en <strong>Pinksteren</strong> (zondag 16 mei).</p>
-
-<h2 id="bandera">2 juli: Dia di Himno i Bandera</h2>
-<p>Op 2 juli viert Curaçao <strong>Dia di Himno i Bandera</strong>, de dag van het volkslied en de vlag. De datum is niet toevallig gekozen. Op 2 juli 1951 kwam de eerste Eilandsraad bijeen, het begin van het zelfbestuur van Curaçao. En op 2 juli 1984 ging de vlag van Curaçao voor het eerst officieel de mast in.</p>
-<p>Er is een officiële ceremonie op het Brionplein, maar ook in de wijken wordt gefeest, met muziek en de vlag aan elk huis. In 2027 valt 2 juli op een vrijdag, dus een lang weekend. Het volkslied, <em>Himno di Kòrsou</em>, lees je met vertaling in ons blog over <a href="/blog/volkslied-curacao" style="color:#006A96;text-decoration:underline">het volkslied van Curaçao</a>.</p>
-
-<h2 id="tula">17 augustus: Tula en de vrijheidsstrijd</h2>
-<p>Op 17 augustus 1795 begon <strong>Tula</strong> met tot slaaf gemaakte mensen op plantage Knip een opstand voor vrijheid. Daarom is 17 augustus op Curaçao de <strong>Dia di Lucha pa Libertat</strong>, de Dag van de Vrijheidsstrijd. Er is een herdenking in het Parke Lucha pa Libertat. Op 3 oktober worden Tula en zijn medestrijders opnieuw herdacht.</p>
-<p>In Nederland herdenken we op 1 juli met Keti Koti de afschaffing van de slavernij in 1863. Op Curaçao staat Tula centraal.</p>
-
-<h2 id="jazz">Eind augustus: Curaçao North Sea Jazz</h2>
-<p>Het grootste muziekfestival van het eiland is <strong>Curaçao North Sea Jazz</strong>, het Caribische zusje van North Sea Jazz in Rotterdam. Het festival is meestal in het laatste weekend van augustus of het eerste weekend van september, bij het World Trade Center in Piscadera. In 2026 was het van 3 tot en met 5 september. De data voor 2027 zetten we hier zodra ze bekend zijn.</p>
-
-<h2 id="dia-di-pais">10 oktober: Dia di Pais Kòrsou</h2>
-<p>Op 10 oktober 2010 werd Curaçao een eigen land binnen het Koninkrijk der Nederlanden. Dat viert het eiland elk jaar met <strong>Dia di Pais Kòrsou</strong>, de Dag van het Land Curaçao. In 2027 valt de dag op een zondag.</p>
-
-<h2 id="nov-dec">November en december: Sinterklaas, kerst en oud en nieuw</h2>
-<p>Op <strong>15 december</strong> is het Koninkrijksdag, ook een vrije dag. Verder eindigt het jaar met drie feesten die je ook uit Nederland kent, maar op Curaçao net anders viert:</p>
-<ul>
-  <li><strong>Sinterklaas</strong> komt in november per boot aan in Willemstad. Lees alles in <a href="/blog/sinterklaas-op-curacao" style="color:#006A96;text-decoration:underline">Sinterklaas op Curaçao</a>.</li>
-  <li><strong>Kerst</strong>, Pasku, vier je met ayaka, ham di Pasku en de hele familie. Zie <a href="/blog/antilliaanse-kerst" style="color:#006A96;text-decoration:underline">de Antilliaanse kerst</a>.</li>
-  <li><strong>Oud en nieuw</strong> begint al 's middags met de pagara. Zie <a href="/blog/oud-en-nieuw-curacao" style="color:#006A96;text-decoration:underline">oud en nieuw op Curaçao</a>.</li>
-</ul>
+<h2 class="fd-sec">Wat er het hele jaar gevierd wordt</h2>
+<section class="fd-ev" style="--c:#C026D3"><p class="fd-pill">🎭 januari en februari</p><h2 id="jan-feb">Aña Nobo en carnaval</h2><p>Het jaar begint met <strong>Aña Nobo</strong>, nieuwjaar. Op zaterdag 2 januari 2027 opent het carnavalsseizoen, met weken vol tumba, optochten en feesten. Het hoogtepunt is de <strong>Gran Marcha</strong> op zondag 7 februari. De maandag daarna is vrij, en op dinsdag 9 februari sluit de Despedida Grandi het seizoen af.</p><p>Alle optochten, tijden en de route: <a href="/blog/carnaval-curacao" style="color:#006A96;text-decoration:underline">Carnaval Curaçao 2027</a>.</p></section>
+<section class="fd-ev" style="--c:#2A8E4F"><p class="fd-pill">🌾 maandag 29 maart</p><h2 id="seu">Pasen en Seú</h2><p>Op Paasmaandag is de <strong>Seú</strong>: de oogstoptocht van Curaçao. Duizenden mensen lopen mee in traditionele kleding, met hoofddoeken en manden, en dansen op de muziek van de seú. In 2026 deden er veertig groepen mee.</p><p>Het feest komt uit de tijd van de slavernij. Na de oogst op de plantages werd er gedankt en gedanst. Volgens de organisatie is Seú inmiddels zelfs groter dan carnaval.</p>
+<div class="fd-tip"><p><b>📍 Waar kijk je?</b> De optocht begint in de ochtend aan de Rooseveltweg in Santa Maria, bij Tesoro Plaza. Hij trekt door Otrobanda en eindigt bij het gebouw van Aqualectra in Mundu Nobo, vlak bij Mangrove Beach. Ga op tijd, neem water en een pet mee, en zoek schaduw. Kijken is gratis.</p></div>
+<p><strong>Seú in Bandabou:</strong> een paar weken later is er vaak nog een tweede optocht, op het westen van het eiland. In 2025 was die op 4 mei. De datum voor 2027 zetten we hier zodra die bekend is.</p></section>
+<section class="fd-ev" style="--c:#E8634A"><p class="fd-pill">👑 april en mei</p><h2 id="april-mei">Koningsdag, 1 mei en Hemelvaart</h2><p><strong>Koningsdag</strong> op dinsdag 27 april is ook op Curaçao een vrije dag. Daarna volgen de <strong>Dag van de Arbeid</strong> (zaterdag 1 mei), <strong>Hemelvaartsdag</strong> (donderdag 6 mei) en <strong>Pinksteren</strong> (zondag 16 mei).</p></section>
+<section class="fd-ev" style="--c:#0077A8"><p class="fd-pill">🇨🇼 vrijdag 2 juli</p><h2 id="bandera">Dia di Himno i Bandera</h2><p>Op 2 juli viert Curaçao de dag van het volkslied en de vlag. Op 2 juli 1951 kwam de eerste Eilandsraad bijeen, het begin van het zelfbestuur. En op 2 juli 1984 ging de vlag van Curaçao voor het eerst officieel de mast in.</p><p>Er is een ceremonie op het Brionplein, maar ook in de wijken wordt gefeest, met muziek en de vlag aan elk huis. Het volkslied lees je met vertaling in <a href="/blog/volkslied-curacao" style="color:#006A96;text-decoration:underline">het volkslied van Curaçao</a>.</p></section>
+<section class="fd-ev" style="--c:#1A2332"><p class="fd-pill">✊ dinsdag 17 augustus</p><h2 id="tula">Tula en de vrijheidsstrijd</h2><p>Op 17 augustus 1795 begon <strong>Tula</strong> met tot slaaf gemaakte mensen op plantage Knip een opstand voor vrijheid. Daarom is 17 augustus de <strong>Dia di Lucha pa Libertat</strong>, de Dag van de Vrijheidsstrijd, met een herdenking in het Parke Lucha pa Libertat. Op 3 oktober worden Tula en zijn medestrijders opnieuw herdacht.</p><p>In Nederland herdenken we op 1 juli met Keti Koti de afschaffing van de slavernij in 1863. Op Curaçao staat Tula centraal.</p></section>
+<section class="fd-ev" style="--c:#F4A236"><p class="fd-pill">🎷 eind augustus</p><h2 id="jazz">Curaçao North Sea Jazz</h2><p>Het grootste muziekfestival van het eiland, het Caribische zusje van North Sea Jazz in Rotterdam. Meestal in het laatste weekend van augustus of het eerste weekend van september, bij het World Trade Center in Piscadera. In 2026 was het van 3 tot en met 5 september. De data voor 2027 zetten we hier zodra ze bekend zijn.</p></section>
+<section class="fd-ev" style="--c:#0077A8"><p class="fd-pill">🏝️ zondag 10 oktober</p><h2 id="dia-di-pais">Dia di Pais Kòrsou</h2><p>Op 10 oktober 2010 werd Curaçao een eigen land binnen het Koninkrijk der Nederlanden. Dat viert het eiland elk jaar met <strong>Dia di Pais Kòrsou</strong>, de Dag van het Land Curaçao.</p></section>
+<section class="fd-ev" style="--c:#2A8E4F"><p class="fd-pill">🎄 november en december</p><h2 id="nov-dec">Sinterklaas, kerst en oud en nieuw</h2><p>Op 15 december is het Koninkrijksdag, ook een vrije dag. Daarna eindigt het jaar met drie feesten die je uit Nederland kent, maar op Curaçao net anders viert:</p><div class="fd-links"><a href="/blog/sinterklaas-op-curacao"><b>🎁 Sinterklaas</b><span>komt in november per boot aan</span></a><a href="/blog/antilliaanse-kerst"><b>🎄 Kerst</b><span>ayaka, ham di Pasku en familie</span></a><a href="/blog/oud-en-nieuw-curacao"><b>🎆 Oud en nieuw</b><span>de pagara begint al 's middags</span></a></div></section>
 
 <h2 id="aruba-bonaire">Feestdagen op Aruba en Bonaire</h2>
 <p>De meeste feestdagen zijn op de drie eilanden hetzelfde. Maar Aruba en Bonaire hebben ook hun eigen dagen:</p>
-<table class="cal">
-  <tr><th>Datum (2027)</th><th>Eiland</th><th>Feestdag</th></tr>
-  <tr><td>ma 25 januari</td><td>Aruba</td><td>Betico Croes Dag, de verjaardag van Betico Croes, de vader van de Status Aparte</td></tr>
-  <tr><td>do 18 maart</td><td>Aruba</td><td>Dia di Himno y Bandera, de dag van het volkslied en de vlag</td></tr>
-  <tr><td>vr 30 april</td><td>Bonaire</td><td>Dia di Rincon, het grootste feest van Bonaire, met de Simadan-optocht</td></tr>
-  <tr><td>ma 6 september</td><td>Bonaire</td><td>Dia di Boneiru, de dag van Bonaire</td></tr>
-</table>
+<div class="fd-isl">
+  <div class="aru"><p class="fd-isl-t">🇦🇼 Aruba</p><p><b>ma 25 januari</b> Betico Croes Dag, de verjaardag van Betico Croes, de vader van de Status Aparte</p><p><b>do 18 maart</b> Dia di Himno y Bandera, de dag van het volkslied en de vlag</p></div>
+  <div class="bon"><p class="fd-isl-t">🇧🇶 Bonaire</p><p><b>vr 30 april</b> Dia di Rincon, het grootste feest van Bonaire, met de Simadan-optocht</p><p><b>ma 6 september</b> Dia di Boneiru, de dag van Bonaire</p></div>
+</div>
 <p>Let op de spelling: op Aruba en Bonaire schrijf je <em>y</em> (Himno y Bandera), op Curaçao <em>i</em> (Himno i Bandera). Meer over de verschillen lees je in <a href="/blog/welke-taal-curacao-bonaire-aruba" style="color:#006A96;text-decoration:underline">welke taal spreken ze op Curaçao, Bonaire en Aruba</a>.</p>
 
 <h2 id="woorden">De Papiamentse namen van de feestdagen</h2>
-<table class="phr">
-  <tr><th>Papiaments</th><th>Nederlands</th></tr>
-  <tr><td>Aña Nobo</td><td>Nieuwjaar</td></tr>
-  <tr><td>Karnaval</td><td>Carnaval</td></tr>
-  <tr><td>Seú</td><td>Oogstfeest</td></tr>
-  <tr><td>Dia di Himno i Bandera</td><td>Dag van het volkslied en de vlag</td></tr>
-  <tr><td>Dia di Lucha pa Libertat</td><td>Dag van de Vrijheidsstrijd</td></tr>
-  <tr><td>Dia di Pais Kòrsou</td><td>Dag van het Land Curaçao</td></tr>
-  <tr><td>Pasku</td><td>Kerst</td></tr>
-  <tr><td>Aña Bieu</td><td>Oudjaar</td></tr>
-</table>
-<p>Wil je iemand met kerst of oud en nieuw iets wensen in het Papiaments? Kijk dan bij <a href="/blog/fijne-feestdagen-papiaments" style="color:#006A96;text-decoration:underline">fijne feestdagen in het Papiaments</a>, met teksten voor een kaartje of appje.</p>
-<p>Het woordje <em>dia</em> betekent dag. Dat ken je misschien al van <a href="/blog/wat-betekent-bon-dia" style="color:#006A96;text-decoration:underline">bon dia</a>, goedemorgen.</p>
+<div class="fd-words"><div><b>Aña Nobo</b><span>Nieuwjaar</span></div><div><b>Karnaval</b><span>Carnaval</span></div><div><b>Seú</b><span>Oogstfeest</span></div><div><b>Dia di Himno i Bandera</b><span>Dag van volkslied en vlag</span></div><div><b>Dia di Lucha pa Libertat</b><span>Dag van de Vrijheidsstrijd</span></div><div><b>Dia di Pais Kòrsou</b><span>Dag van het Land Curaçao</span></div><div><b>Pasku</b><span>Kerst</span></div><div><b>Aña Bieu</b><span>Oudjaar</span></div></div>
+<p>Het woordje <em>dia</em> betekent dag. Dat ken je misschien al van <a href="/blog/wat-betekent-bon-dia" style="color:#006A96;text-decoration:underline">bon dia</a>, goedemorgen. Wil je iemand met kerst of oud en nieuw iets wensen? Kijk dan bij <a href="/blog/fijne-feestdagen-papiaments" style="color:#006A96;text-decoration:underline">fijne feestdagen in het Papiaments</a>.</p>
 
 <div class="cta-box">
   <h3>Leer de woorden voor het feest in les 10</h3>
@@ -400,33 +378,7 @@ article tr:nth-child(even) td{background:#F8FAFC}
 </div>
 
 <h2 id="faq">Veelgestelde vragen over feestdagen op Curaçao</h2>
-
-<h3>Wat zijn de officiële vrije dagen op Curaçao?</h3>
-<p>De vrije dagen staan in de Arbeidsregeling Curaçao: Nieuwjaar, de maandag na de Gran Marcha, Goede Vrijdag, Pasen (twee dagen), Koningsdag, Dag van de Arbeid, Hemelvaart, Pinksteren, Dia di Himno i Bandera (2 juli), Dia di Pais Kòrsou (10 oktober), Koninkrijksdag (15 december) en de twee kerstdagen. Op oudjaarsavond zijn werknemers een paar uur eerder vrij.</p>
-
-<h3>Hoeveel vrije dagen heeft Curaçao in 2027?</h3>
-<p>Veertien: vr 1 januari, ma 8 februari, vr 26 maart, zo 28 en ma 29 maart, di 27 april, za 1 mei, do 6 mei, zo 16 mei, vr 2 juli, zo 10 oktober, wo 15 december, en za 25 en zo 26 december. Daarbij komen een paar uur op oudjaarsavond.</p>
-
-<h3>Wanneer zijn de schoolvakanties op Curaçao in 2027?</h3>
-<p>Dat verschilt per school. Bij scholen als VPCO en de Johan van Walbeeckschool is de paasvakantie van donderdag 25 maart tot en met vrijdag 2 april 2027. Rond carnaval (8 februari) en in mei zijn er ook vrije dagen. Check altijd het rooster van de school zelf.</p>
-
-<h3>Wat is het schema voor carnaval op Curaçao in 2027?</h3>
-<p>De Gran Marcha is op zondag 7 februari 2027 en de afscheidsoptocht op dinsdag 9 februari. Het seizoen opent op zaterdag 2 januari. Alle optochten, tijden en de route staan in ons blog <a href="/blog/carnaval-curacao" style="color:#006A96;text-decoration:underline">Carnaval Curaçao 2027</a>.</p>
-
-<h3>Wanneer is Seú in 2027?</h3>
-<p>De grote Seú-optocht is elk jaar op Paasmaandag. In 2027 is dat maandag 29 maart. De optocht begint aan de Rooseveltweg in Santa Maria en trekt door Otrobanda.</p>
-
-<h3>Is Koningsdag een vrije dag op Curaçao?</h3>
-<p>Ja. Koningsdag op dinsdag 27 april 2027 is op Curaçao een vrije dag. Op Bonaire is drie dagen later, op 30 april, ook Dia di Rincon.</p>
-
-<h3>Wat vieren ze op Curaçao op 2 juli?</h3>
-<p>Op 2 juli is het Dia di Himno i Bandera, de dag van het volkslied en de vlag. Op die datum kwam in 1951 de eerste Eilandsraad bijeen, en in 1984 werd de vlag van Curaçao voor het eerst officieel gehesen.</p>
-
-<h3>Wanneer is Curaçao North Sea Jazz 2027?</h3>
-<p>De data voor 2027 zijn nog niet bekend. Het festival is meestal in het laatste weekend van augustus of het eerste weekend van september. In 2026 was het van 3 tot en met 5 september.</p>
-
-<h3>Wat is Dia di Pais Kòrsou?</h3>
-<p>Dia di Pais Kòrsou, de Dag van het Land Curaçao, is op 10 oktober. Op die dag in 2010 werd Curaçao een eigen land binnen het Koninkrijk der Nederlanden.</p>
+<div class="fd-faq"><details><summary>Wat zijn de officiële vrije dagen op Curaçao?</summary><p>De vrije dagen staan in de Arbeidsregeling Curaçao: Nieuwjaar, de maandag na de Gran Marcha, Goede Vrijdag, Pasen (twee dagen), Koningsdag, Dag van de Arbeid, Hemelvaart, Pinksteren, Dia di Himno i Bandera (2 juli), Dia di Pais Kòrsou (10 oktober), Koninkrijksdag (15 december) en de twee kerstdagen. Op oudjaarsavond zijn werknemers een paar uur eerder vrij.</p></details><details><summary>Hoeveel vrije dagen heeft Curaçao in 2027?</summary><p>Veertien: vr 1 januari, ma 8 februari, vr 26 maart, zo 28 en ma 29 maart, di 27 april, za 1 mei, do 6 mei, zo 16 mei, vr 2 juli, zo 10 oktober, wo 15 december, en za 25 en zo 26 december. Daarbij komen een paar uur op oudjaarsavond.</p></details><details><summary>Wanneer zijn de schoolvakanties op Curaçao in 2027?</summary><p>Dat verschilt per school. Bij scholen als VPCO en de Johan van Walbeeckschool is de paasvakantie van donderdag 25 maart tot en met vrijdag 2 april 2027. Rond carnaval (8 februari) en in mei zijn er ook vrije dagen. Check altijd het rooster van de school zelf.</p></details><details><summary>Wat is het schema voor carnaval op Curaçao in 2027?</summary><p>De Gran Marcha is op zondag 7 februari 2027 en de afscheidsoptocht op dinsdag 9 februari. Het seizoen opent op zaterdag 2 januari. Alle optochten, tijden en de route staan in ons blog <a href="/blog/carnaval-curacao" style="color:#006A96;text-decoration:underline">Carnaval Curaçao 2027</a>.</p></details><details><summary>Wanneer is Seú in 2027?</summary><p>De grote Seú-optocht is elk jaar op Paasmaandag. In 2027 is dat maandag 29 maart. De optocht begint aan de Rooseveltweg in Santa Maria en trekt door Otrobanda.</p></details><details><summary>Is Koningsdag een vrije dag op Curaçao?</summary><p>Ja. Koningsdag op dinsdag 27 april 2027 is op Curaçao een vrije dag. Op Bonaire is drie dagen later, op 30 april, ook Dia di Rincon.</p></details><details><summary>Wat vieren ze op Curaçao op 2 juli?</summary><p>Op 2 juli is het Dia di Himno i Bandera, de dag van het volkslied en de vlag. Op die datum kwam in 1951 de eerste Eilandsraad bijeen, en in 1984 werd de vlag van Curaçao voor het eerst officieel gehesen.</p></details><details><summary>Wanneer is Curaçao North Sea Jazz 2027?</summary><p>De data voor 2027 zijn nog niet bekend. Het festival is meestal in het laatste weekend van augustus of het eerste weekend van september. In 2026 was het van 3 tot en met 5 september.</p></details><details><summary>Wat is Dia di Pais Kòrsou?</summary><p>Dia di Pais Kòrsou, de Dag van het Land Curaçao, is op 10 oktober. Op die dag in 2010 werd Curaçao een eigen land binnen het Koninkrijk der Nederlanden.</p></details></div>
 
 <div class="lees-ook">
   <h4>Lees ook</h4>
