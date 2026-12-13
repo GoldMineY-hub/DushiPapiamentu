@@ -34,6 +34,10 @@
 .dsu-mid .dsu-n{color:#005A7D}
 .dsu-end .dsu-n{color:#F4A236}
 .dsu-ok .dsu-n{display:none}
+.dsu-top{margin:22px 0 28px;padding:16px 18px}
+.dsu-top .dsu-t{font-size:16px}
+.dsu-top .dsu-s{font-size:13.5px;margin-bottom:12px}
+.dsu-top .dsu-p{font-size:11px;margin-top:8px}
 @media(max-width:480px){.dsu-f{flex-direction:column}.dsu-f button{width:100%}.dsu-end{padding:28px 18px}.dsu-end .dsu-t{font-size:23px}}
 
 /* Deelknoppen */

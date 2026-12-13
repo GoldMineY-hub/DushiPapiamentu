@@ -22,8 +22,22 @@
     var ov = document.querySelector('[data-dsu-title]');
     var om = document.querySelector('[data-dsu-mid-title]');
     var testbaar = kind !== 'les' && !(om && kind === 'mid') && !(ov && !ov.hasAttribute('data-dsu-ab'));
-    var ab = testbaar ? abVariant() : '';
+    var ab = testbaar ? 'b' : ''; /* A/B-test afgerond 13 dec: b (cursus) won, 10 tegen 5 */
     var nieuw = ab === 'b';
+    if (kind === 'top') {
+      d.className = 'dsu dsu-mid dsu-top dsu-cursus';
+      var owt = document.querySelector('[data-dsu-onderwerp]');
+      var wt = owt ? owt.getAttribute('data-dsu-onderwerp') : '';
+      d.innerHTML =
+        '<p class="dsu-t">&#127891; ' + (wt ? 'Meer dan alleen <em>' + wt + '</em>? Leer Papiamentu in 12 gratis lessen' : 'Leer Papiamentu in 12 gratis lessen') + '</p>' +
+        '<p class="dsu-s">Van twee locals van K&ograve;rsou. Je begint meteen met les 1.</p>' +
+        '<form class="dsu-f" novalidate>' +
+        '<input type="email" name="email" placeholder="Je e-mailadres" autocomplete="email" aria-label="E-mailadres" required>' +
+        '<button type="submit">Start gratis</button>' +
+        '</form><div class="dsu-m" role="status"></div><p class="dsu-p">' + PRIV + '</p>';
+      d.querySelector('form').addEventListener('submit', submit);
+      return d;
+    }
     if (kind === 'les') {
       d.className = 'dsu dsu-end dsu-les';
       d.innerHTML =
@@ -98,6 +112,7 @@
     var c = (f.parentNode && f.parentNode.className) || '';
     if (c.indexOf('dsu-sheet') > -1) return 'menu';
     var ab = (f.parentNode && f.parentNode.getAttribute && f.parentNode.getAttribute('data-ab')) || '';
+    if (c.indexOf('dsu-top') > -1) return 'top';
     var b = c.indexOf('dsu-les') > -1 ? 'les' : (c.indexOf('dsu-mid') > -1 ? 'mid' : 'eind');
     return ab ? b + '-' + ab : b;
   }
@@ -260,6 +275,10 @@
     if (!art) return;
     var back = null, links = art.querySelectorAll('a[href="/blog/"]');
     for (var i = 0; i < links.length; i++) { if (/Terug/.test(links[i].textContent)) { back = links[i].parentNode; break; } }
+
+    // Bovenaan: direct onder het Kort-antwoordblok (alleen blogs met de nieuwe opmaak)
+    var ka = art.querySelector('.ka');
+    if (ka && ka.parentNode) ka.parentNode.insertBefore(box('top'), ka.nextSibling);
 
     // Halverwege: voor de 3e tussenkop (of 2e als er weinig zijn)
     var heads = art.querySelectorAll('h2');
