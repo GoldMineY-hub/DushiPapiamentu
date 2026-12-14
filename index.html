@@ -547,6 +547,7 @@ button{font-family:'DM Sans','DM Fallback',sans-serif}
 }
 </script>
 <link rel="stylesheet" href="/nav.css">
+<script src="/mailcheck.js?v=1" defer></script>
 <script src="/nav.js" defer></script>
 <script src="/progress.js?v=1" defer></script>
 </head>
@@ -896,6 +897,23 @@ function handleSignup(el) {
   if (!email || !email.includes('@')) {
     msg.style.color = '#E8634A';
     msg.textContent = 'Vul een geldig e-mailadres in.';
+    return;
+  }
+
+  var chk = (window.dpMailCheck && box.getAttribute('data-ok') !== email) ? window.dpMailCheck(email) : null;
+  if (chk) {
+    var bs = 'border:none;border-radius:8px;padding:8px 13px;margin:8px 6px 0 0;font-family:inherit;font-weight:700;font-size:13px;line-height:1;cursor:pointer;';
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    msg.style.color = 'rgba(255,255,255,0.95)';
+    msg.innerHTML = chk.fix
+      ? 'Bedoel je <b>' + esc(chk.fix) + '</b>?<br><button type="button" data-k="ja" style="' + bs + 'background:#F4A236;color:#1A2332">Ja, verbeter het</button><button type="button" data-k="nee" style="' + bs + 'background:rgba(255,255,255,.15);color:#fff">Nee, het klopt</button>'
+      : 'Klopt je e-mailadres? Er lijkt een punt te missen v&oacute;&oacute;r <b>' + esc(chk.warn) + '</b>. Pas het aan in het veld, of ga gewoon door.<br><button type="button" data-k="nee" style="' + bs + 'background:rgba(255,255,255,.15);color:#fff">Ja, het klopt</button>';
+    msg.onclick = function (ev) {
+      var k = ev.target && ev.target.getAttribute('data-k'); if (!k) return;
+      msg.onclick = null; msg.textContent = '';
+      if (k === 'ja') box.querySelector('input[type=email]').value = chk.fix; else box.setAttribute('data-ok', email);
+      handleSignup(el);
+    };
     return;
   }
 
