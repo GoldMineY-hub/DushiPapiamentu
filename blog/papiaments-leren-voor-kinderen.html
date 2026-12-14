@@ -210,7 +210,7 @@ article tr:nth-child(even) td{background:#F8FAFC}
 <link rel="stylesheet" href="/nav.css">
 <script src="/nav.js" defer></script>
 <link rel="stylesheet" href="/signup.css?v=4">
-<script src="/signup.js?v=11" defer></script>
+<script src="/signup.js?v=12" defer></script>
 <style>.dp-foto{margin:18px 0 24px}.dp-foto img{width:100%;height:auto;border-radius:14px;display:block;background:#E6F1FB}.dp-foto figcaption{font-size:13px;color:#5C6B7A;margin-top:6px;line-height:1.45}.dp-foto figcaption a{color:#5C6B7A;text-decoration:underline}.dp-hero{margin:0 0 24px}@media(max-width:600px){.dp-hero img{height:180px;object-fit:cover}}</style>
 <meta name="robots" content="max-image-preview:large">
 <style>
@@ -286,6 +286,7 @@ article{max-width:820px}
 .tl li{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:14px 16px;margin:0 0 10px;font-size:15.5px;line-height:1.6}
 .tl li b{color:#0077A8}
 </style>
+<style>footer p a{text-decoration:underline}</style>
 </head>
 <body>
 <nav class="nav dpn" aria-label="Hoofdmenu">
@@ -312,7 +313,7 @@ article{max-width:820px}
   <div class="h-by"><span class="av">R</span><span class="av av2">M</span><span>Door <b>Riley en Mirjela</b>, twee locals van Kòrsou</span><span class="dot">&bull;</span><span>13 december 2026</span></div>
 </div>
 
-<article>
+<article role="main">
 
 <div class="ka"><p class="ka-l">Kort antwoord</p><div class="ka-g"><div><b>1 ouder, 1 taal</b><span>zo deden wij het thuis</span></div><div><b>Elke dag</b><span>korte momenten werken het best</span></div><div><b>Spelenderwijs</b><span>met spelletjes en liedjes</span></div></div><p><b>Kinderen leren Papiaments het makkelijkst als ze het elke dag horen.</b> Bij ons thuis sprak Riley Nederlands tegen de kinderen en Mirjela Papiaments. Zo hebben ze allebei de talen geleerd.</p></div>
 
@@ -385,6 +386,7 @@ article{max-width:820px}
 .sp-c .u{font-size:12px;color:#0077A8;margin-top:4px}
 .sp-w{margin-top:14px;background:#2A8E4F;color:#fff;border-radius:14px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px}
 .sp-w[hidden]{display:none}
+.sp-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sp-w b{font-size:18px}
 .sp-w .sp-r2{background:#fff;color:#2A8E4F}
 </style>
@@ -405,17 +407,17 @@ article{max-width:820px}
     var set=SETS[cur],cards=[];total=set.length;turns=0;pairs=0;open=[];busy=false;win.hidden=true;
     set.forEach(function(w,i){cards.push({id:i,h:'<span class="e">'+w[0]+'</span><span class="n">'+w[1]+'</span>'});cards.push({id:i,h:'<span class="w">'+w[2]+'</span><span class="u">'+w[3]+'</span>'})});
     g.innerHTML='';
-    shuffle(cards).forEach(function(c){var b=document.createElement('button');b.type='button';b.className='sp-c';b.dataset.id=c.id;b.setAttribute('aria-label','Kaartje omdraaien');b.innerHTML='<span class="b">?</span><span class="f">'+c.h+'</span>';g.appendChild(b)});
+    shuffle(cards).forEach(function(c){var b=document.createElement('button');b.type='button';b.className='sp-c';b.dataset.id=c.id;b.innerHTML='<span class="b">?<span class="sp-vh"> Kaartje omdraaien</span></span><span class="f" aria-hidden="true">'+c.h+'</span>';g.appendChild(b)});
     stat();
   }
   g.addEventListener('click',function(ev){
     var c=ev.target.closest('.sp-c');if(!c||busy||c.classList.contains('open'))return;
-    c.classList.add('open');open.push(c);
+    c.classList.add('open');c.querySelector('.f').removeAttribute('aria-hidden');open.push(c);
     if(open.length<2)return;
     turns++;var a=open[0],b=open[1];open=[];
     if(a.dataset.id===b.dataset.id){a.classList.add('ok');b.classList.add('ok');pairs++;stat();
       if(pairs===total){win.querySelector('span').textContent='Alle '+total+' paren gevonden in '+turns+' beurten.';win.hidden=false}
-    }else{busy=true;stat();setTimeout(function(){a.classList.remove('open');b.classList.remove('open');busy=false},900)}
+    }else{busy=true;stat();setTimeout(function(){a.classList.remove('open');b.classList.remove('open');a.querySelector('.f').setAttribute('aria-hidden','true');b.querySelector('.f').setAttribute('aria-hidden','true');busy=false},900)}
   });
   Object.keys(SETS).forEach(function(k){var t=document.createElement('button');t.type='button';t.textContent=k;t.setAttribute('role','tab');t.setAttribute('aria-selected',k===cur);t.onclick=function(){cur=k;[].forEach.call(tabs.children,function(x){x.setAttribute('aria-selected',x===t)});deal()};tabs.appendChild(t)});
   root.querySelector('.sp-r').onclick=deal;root.querySelector('.sp-r2').onclick=deal;
@@ -457,7 +459,7 @@ article{max-width:820px}
 <div class="fd-faq"><details><summary>Hoe leer je een kind Papiaments?</summary><p>Het makkelijkst gaat het als je kind de taal elke dag hoort. Spreek op vaste momenten Papiaments, zoals bij het opstaan, eten en naar bed gaan. Speel spelletjes, zing liedjes en lees samen boekjes. Bij ons thuis sprak Mirjela altijd Papiaments tegen de kinderen en Riley Nederlands. Zo leerden ze allebei de talen.</p></details><details><summary>Raakt mijn kind niet in de war van twee talen?</summary><p>Nee, kinderen kunnen prima twee talen tegelijk leren. Soms gooien ze de talen een tijdje door elkaar. Dat is normaal en gaat vanzelf over. Het helpt als elke ouder vasthoudt aan zijn eigen taal, zodat je kind weet welke taal bij wie hoort.</p></details><details><summary>Wat als maar één ouder Papiaments spreekt?</summary><p>Dat is precies hoe wij het deden. De ouder die Papiaments spreekt, praat altijd Papiaments tegen het kind. De andere ouder spreekt Nederlands. Deze manier heet één ouder, één taal.</p></details><details><summary>Vanaf welke leeftijd kan een kind Papiaments leren?</summary><p>Je kunt beginnen vanaf de geboorte. Hoe eerder een kind de taal elke dag hoort, hoe vanzelfsprekender het wordt. Maar ook oudere kinderen kunnen het prima leren, bijvoorbeeld met spelletjes, liedjes en korte lessen.</p></details><details><summary>Is er een gratis spel om Papiaments te leren?</summary><p>Ja. Op deze pagina staat ons gratis memoryspel Zoek het paar. Je kind zoekt het plaatje bij het Papiamentse woord, met uitspraak erbij. Er zijn vijf thema&#x27;s: kleuren, tellen, lichaam, dieren en familie.</p></details><details><summary>Moet mijn kind Papiamentu of Papiamento leren?</summary><p>Dat hangt af van de familie. Op Curaçao en Bonaire schrijf je Papiamentu, op Aruba Papiamento. Het is dezelfde taal, met kleine verschillen in spelling en woorden. Kies de variant die jullie familie spreekt.</p></details></div>
 
 <div class="lees-ook">
-  <h4>Lees ook</h4>
+  <h4 aria-level="3">Lees ook</h4>
   <a href="/blog/papiaments-leren-voor-beginners">
     <div><div class="lees-ook-title">Papiaments voor beginners</div><div class="lees-ook-sub">Je eerste woorden, uitspraak en grammatica</div></div>
     <span style="color:#0077A8">→</span>

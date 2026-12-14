@@ -256,9 +256,9 @@
     var d = document.createElement('div');
     d.className = 'ldl-sh';
     d.innerHTML = '<p class="ldl-sh-t">Ken je iemand die dit leuk vindt? Deel het artikel</p><div class="ldl-sh-b">' +
-      '<a class="ldl-wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + e(title + ' ' + url) + '">' + ic.wa + 'WhatsApp</a>' +
-      '<a class="ldl-fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + e(url) + '">' + ic.fb + 'Facebook</a>' +
-      '<a class="ldl-pi" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=' + e(url) + (media ? '&media=' + e(media) : '') + '&description=' + e(title) + '">' + ic.pi + 'Pinterest</a>' +
+      '<a class="ldl-wa" aria-label="Deel op WhatsApp" target="_blank" rel="noopener" href="https://wa.me/?text=' + e(title + ' ' + url) + '">' + ic.wa + 'WhatsApp</a>' +
+      '<a class="ldl-fb" aria-label="Deel op Facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + e(url) + '">' + ic.fb + 'Facebook</a>' +
+      '<a class="ldl-pi" aria-label="Deel op Pinterest" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=' + e(url) + (media ? '&media=' + e(media) : '') + '&description=' + e(title) + '">' + ic.pi + 'Pinterest</a>' +
       '<button type="button" class="ldl-cp">' + ic.cp + '<span>Link kopi&euml;ren</span></button></div>';
     d.querySelector('.ldl-cp').addEventListener('click', function () {
       var s = this.querySelector('span');
