@@ -317,7 +317,27 @@
     });
   }
 
+
+  /* Les 1: na het aanmelden een korte melding dat de woordenlijst in de mail zit (spam/Promoties) */
+  function mailHint() {
+    if (location.pathname.indexOf('lesson-1-bon-bini') === -1) return;
+    var ok = false;
+    try { ok = localStorage.getItem('dp_signed_up') === '1' && !localStorage.getItem('dp_mailhint'); } catch (e) { return; }
+    if (!ok) return;
+    if (!/dushipapiamentu\.nl|localhost/.test(document.referrer || '')) return;
+    var main = document.querySelector('.ly > main'); if (!main) return;
+    var d = document.createElement('div');
+    d.setAttribute('role', 'status');
+    d.style.cssText = 'position:relative;background:#ECF8F1;border:1px solid #A7D7B8;border-radius:14px;padding:14px 44px 14px 16px;margin:18px 0 0;font-size:15px;line-height:1.55;color:#1A2332';
+    d.innerHTML = '&#128236; <b>Je woordenlijst is onderweg naar je inbox.</b> Niet gezien? Kijk ook in je spam of bij Promoties.' +
+      '<button type="button" aria-label="Sluiten" style="position:absolute;top:8px;right:8px;width:30px;height:30px;border:none;background:none;font-size:20px;line-height:1;color:#5C6B7A;cursor:pointer">&times;</button>';
+    d.querySelector('button').onclick = function () { d.parentNode && d.parentNode.removeChild(d); };
+    main.insertBefore(d, main.firstChild);
+    try { localStorage.setItem('dp_mailhint', '1'); } catch (e) {}
+  }
+
   function init() {
+    mailHint();
     sheetHook();
     share();
     if (done()) return;
