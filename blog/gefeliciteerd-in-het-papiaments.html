@@ -2,14 +2,17 @@
 <html lang="nl">
 <head>
 <meta charset="UTF-8">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 <link rel="apple-touch-icon" href="/favicon.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Gefeliciteerd in het Papiaments is Pabien! (pa-bie-EN). Ook: masha pabien, hopi aña mas pa bin en wat je op een kaartje of in een appje schrijft. Van twee locals van Kòrsou.">
 <meta property="og:title" content="Gefeliciteerd in het Papiaments: Pabien! (met uitspraak en kaartteksten)">
 <meta property="og:description" content="Gefeliciteerd in het Papiaments is Pabien! (pa-bie-EN). Ook: masha pabien, hopi aña mas pa bin en wat je op een kaartje of in een appje schrijft. Van twee locals van Kòrsou.">
 <meta property="og:url" content="https://dushipapiamentu.nl/blog/gefeliciteerd-in-het-papiaments">
-<meta property="og:type" content="article">
 <meta property="og:image" content="https://dushipapiamentu.nl/images/foto/curacao-letters-feest.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,7 +34,7 @@
 .nr button{background:#F4A236;color:#1A2332;border:none;border-radius:8px;padding:7px 16px;font-size:12px;font-weight:700;cursor:pointer;font-family:'DM Sans','DM Fallback',sans-serif;white-space:nowrap}
 @media(max-width:600px){.nr a{display:none}}
 @media(max-width:360px){.nr button{padding:6px 12px;font-size:11px}}
-.hero{background:linear-gradient(135deg,#0369A1 0%,#075985 40%,#1A2332 100%);padding:90px 24px 56px;text-align:center;position:relative;overflow:hidden}
+.hero{background:linear-gradient(135deg,#534AB7 0%,#3730A3 45%,#1A2332 100%);padding:90px 24px 56px;text-align:center;position:relative;overflow:hidden}
 .hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:32px;background:#FAFCFE;border-radius:32px 32px 0 0}
 .breadcrumb{font-size:13px;color:rgba(255,255,255,0.7);margin-bottom:14px}
 .breadcrumb a{color:rgba(255,255,255,0.9);text-decoration:underline;text-decoration:none}
@@ -50,21 +53,29 @@ article p{font-size:15px;line-height:1.8;color:#374151;margin:0 0 16px}
 article ul{margin:0 0 16px 20px;font-size:15px;line-height:1.8;color:#374151}
 article li{margin-bottom:8px}
 article strong{color:#1A2332;font-weight:600}
-article table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:14px}
-article th{background:#0077A8;color:#fff;padding:10px 14px;text-align:left;font-weight:600;font-size:13px}
-article td{padding:10px 14px;border-bottom:1px solid #E8ECF1;color:#374151}
-article tr:nth-child(even) td{background:#F8FAFC}
 
-/* EILAND KAARTJES */
-.eiland-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
-.ek{background:#fff;border-radius:16px;padding:20px;border:1px solid #E2E8F0;text-align:center}
-.ek-flag{font-size:36px;margin-bottom:10px}
-.ek-name{font-family:'Playfair Display','PF Fallback',Georgia,serif;font-size:17px;font-weight:700;color:#1A2332;margin-bottom:6px}
-.ek-taal{font-size:12px;font-weight:700;color:#0077A8;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
-.ek-desc{font-size:12px;color:#5C6B7A;line-height:1.5}
+/* DUSHI HERO WORD */
+.dushi-hero{text-align:center;padding:40px 20px;background:linear-gradient(135deg,#FDF2F8,#FCE7F3);border-radius:20px;margin:28px 0;border:1px solid #FBCFE8}
+.dushi-hero .word{font-family:'Playfair Display','PF Fallback',Georgia,serif;font-size:80px;font-weight:700;color:#BE185D;line-height:1;margin-bottom:8px}
+.dushi-hero .pron{font-size:16px;color:#9D174D;font-style:italic;margin-bottom:16px}
+.dushi-hero .short-def{font-size:18px;color:#1A2332;font-weight:500;line-height:1.6}
 
-.tip{background:linear-gradient(135deg,#F5E6C8,#FBF4E8);border-radius:12px;padding:18px 20px;border:1px solid #E8D5B0;margin:20px 0}
-.tip b{font-size:11px;font-weight:700;letter-spacing:1px;color:#F4A236;display:block;margin-bottom:6px}
+/* BETEKENIS KAARTJES */
+.betekenis-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}
+.bk{background:#fff;border-radius:14px;padding:18px;border:1px solid #E2E8F0}
+.bk-emoji{font-size:28px;margin-bottom:8px}
+.bk-title{font-size:14px;font-weight:700;color:#1A2332;margin-bottom:4px}
+.bk-desc{font-size:13px;color:#5C6B7A;line-height:1.5}
+.bk-example{font-size:13px;color:#BE185D;font-style:italic;margin-top:6px;font-family:'Playfair Display','PF Fallback',Georgia,serif}
+
+/* GEBRUIK TABEL */
+.gebruik-card{background:#fff;border-radius:14px;border:1px solid #E2E8F0;margin:14px 0;padding:18px 20px;display:flex;gap:16px;align-items:flex-start}
+.gebruik-pap{font-family:'Playfair Display','PF Fallback',Georgia,serif;font-size:18px;font-weight:700;color:#BE185D;min-width:180px}
+.gebruik-body .nl{font-size:14px;font-weight:600;color:#1A2332;margin-bottom:3px}
+.gebruik-body .uitleg{font-size:13px;color:#5C6B7A;line-height:1.5}
+
+.tip{background:linear-gradient(135deg,#FDF2F8,#FCE7F3);border-radius:12px;padding:18px 20px;border:1px solid #FBCFE8;margin:20px 0}
+.tip b{font-size:11px;font-weight:700;letter-spacing:1px;color:#BE185D;display:block;margin-bottom:6px}
 .tip p{font-size:14px;line-height:1.6;color:#1A2332;font-style:italic;font-family:'Playfair Display','PF Fallback',Georgia,serif;margin:0}
 .info-box{background:#E6F1FB;border-radius:12px;padding:18px 20px;border:1px solid #B5D4F4;margin:20px 0}
 .info-box h4{font-size:13px;font-weight:700;color:#005A7D;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
@@ -85,9 +96,7 @@ article tr:nth-child(even) td{background:#F8FAFC}
 .ft{text-align:center;padding:32px 20px;font-size:12px;color:#64748B;border-top:1px solid #E8ECF1}
 .ft a{color:#0077A8}
 @media(max-width:768px){}
-@media(max-width:600px){.eiland-grid{grid-template-columns:1fr}}
-@media(max-width:480px){article{padding:20px 16px 60px}}
-.phr td:first-child{font-weight:600;color:#1A2332}.src{font-size:12px;color:#5C6B7A;line-height:1.6}.src a{color:#0077A8;text-decoration:underline}
+@media(max-width:480px){article{padding:20px 16px 60px}.betekenis-grid{grid-template-columns:1fr}.dushi-hero .word{font-size:60px}.gebruik-card{flex-direction:column;gap:8px}.gebruik-pap{min-width:unset}}
 </style>
 <script type="application/ld+json">
 {
@@ -209,6 +218,79 @@ article tr:nth-child(even) td{background:#F8FAFC}
 <script src="/signup.js?v=12" defer></script>
 <style>.dp-foto{margin:18px 0 24px}.dp-foto img{width:100%;height:auto;border-radius:14px;display:block;background:#E6F1FB}.dp-foto figcaption{font-size:13px;color:#5C6B7A;margin-top:6px;line-height:1.45}.dp-foto figcaption a{color:#5C6B7A;text-decoration:underline}.dp-hero{margin:0 0 24px}@media(max-width:600px){.dp-hero img{height:180px;object-fit:cover}}</style>
 <meta name="robots" content="max-image-preview:large">
+<style>
+.h-by{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:#CFE3EE;margin-top:14px;position:relative}.h-by b{color:#fff}
+.av{width:28px;height:28px;border-radius:50%;background:#00B8D4;color:#1A2332;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:2px solid #1A2332;font-size:12px}.av2{background:#F4A236;margin-left:-12px;margin-right:4px}
+article{max-width:820px}
+.ka{background:linear-gradient(135deg,#1A2332,#0077A8);color:#fff;border-radius:20px;padding:26px 26px 22px;margin:0 0 20px}
+.ka-l{font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 14px;color:#CFE3EE}
+.ka-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.ka-g div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px}
+.ka-g b{display:block;font-size:26px;color:#F4A236;font-family:'Playfair Display',Georgia,serif}
+.ka-g span{font-size:14px;color:#E2F2F8;line-height:1.4}
+.ka>p:last-child{margin:0;font-size:16px;line-height:1.6;color:#F1F8FB}.ka b{color:#fff}.ka-g b{color:#F4A236}
+.toc3{background:#fff;border:1px solid #CFE3EE;border-left:5px solid #0077A8;border-radius:16px;margin:0 0 28px}
+.toc3 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;font-weight:700;font-size:15px;color:#0077A8}
+.toc3 summary::-webkit-details-marker{display:none}
+.toc3 summary em{font-style:normal;font-weight:600;font-size:13px;color:#5C6B7A;display:flex;align-items:center;gap:8px}
+.toc3 summary em::after{content:'';width:9px;height:9px;border-right:2px solid #0077A8;border-bottom:2px solid #0077A8;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+.toc3[open] summary em::after{transform:rotate(225deg);margin-top:4px}
+.toc3 div{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 20px 18px}
+.toc3 a{display:flex;align-items:center;gap:8px;background:#F1F8FB;border:1px solid #CFE3EE;color:#1A2332;font-weight:600;font-size:14px;padding:8px 12px 8px 8px;border-radius:12px;text-decoration:none}
+.toc3 a b{flex:0 0 22px;height:22px;border-radius:50%;background:#0077A8;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.toc3 a:hover{background:#E0F0F7}
+.fd-legend{font-size:13px;color:#5C6B7A;margin:-4px 0 12px;display:flex;align-items:center;gap:6px}.hl-dot{width:12px;height:12px;border-radius:4px;background:#FFF4E0;border:2px solid #F4A236;display:inline-block}
+.fd-cal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 18px}
+.fd-c{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:12px 14px}
+.fd-c.hl{background:#FFF8EC;border-color:#F4C99B}
+.fd-d{flex:0 0 54px;height:54px;border-radius:12px;background:#0077A8;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.fd-c.hl .fd-d{background:#F4A236;color:#1A2332}
+.fd-d b{font-size:21px;font-family:'Playfair Display',Georgia,serif}.fd-d span{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;margin-top:3px}
+.fd-n{margin:0!important;font-weight:700;color:#1A2332;font-size:15px;line-height:1.3}.fd-w{margin:2px 0 0!important;font-size:13px;color:#5C6B7A;line-height:1.35}
+.fd-note{background:#F1F8FB;border-radius:14px;padding:14px 18px;margin:0 0 32px}.fd-note p{margin:0;font-size:14.5px;line-height:1.6}
+.fd-lw{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 10px}
+.fd-lw div{background:linear-gradient(160deg,#0077A8,#1E3A8A);color:#fff;border-radius:16px;padding:16px 14px;text-align:center}
+.fd-lw b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1;color:#F4A236}.fd-lw span{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#CFE3EE}
+.fd-lw p{margin:10px 0 2px!important;font-size:13px;font-weight:700;color:#fff}.fd-lw em{font-style:normal;font-size:13px;color:#CFE3EE}
+.fd-small{font-size:14px;color:#5C6B7A;line-height:1.6;margin-bottom:32px}
+.fd-school{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 10px}
+.fd-school div{background:#fff;border:1px solid #E2E8F0;border-left:4px solid #2A8E4F;border-radius:12px;padding:12px 14px}
+.fd-school b{display:block;color:#1A2332;font-size:15px}.fd-school span{font-size:14px;color:#5C6B7A}
+.fd-sec{margin-top:40px}
+.fd-ev{background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:20px 22px 6px;margin:0 0 16px;border-top:5px solid var(--c)}
+.fd-ev h2{margin:4px 0 10px!important;font-size:24px}
+.fd-pill{display:inline-block;margin:0!important;background:#F1F5F9;color:#1A2332;font-weight:700;font-size:13px;border-radius:100px;padding:5px 12px}
+.fd-tip{background:#ECF8F1;border-radius:12px;padding:12px 16px;margin:0 0 14px}.fd-tip p{margin:0;font-size:14.5px;line-height:1.6}
+.fd-links{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.fd-links a{display:block;background:#F1F8FB;border:1px solid #CFE3EE;border-radius:12px;padding:12px;text-decoration:none}.fd-links b{display:block;color:#0077A8;font-size:15px}.fd-links span{font-size:13px;color:#5C6B7A}
+.fd-isl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 16px}
+.fd-isl>div{border-radius:16px;padding:16px 18px;border:1px solid #E2E8F0}.fd-isl .aru{background:#EEF6FF}.fd-isl .bon{background:#FFF8EC}
+.fd-isl-t{font-weight:700;font-size:17px;margin:0 0 8px!important;color:#1A2332}.fd-isl p{font-size:14px;line-height:1.5;margin:0 0 8px}.fd-isl p b{display:block;color:#1A2332}
+.fd-words{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}
+.fd-words div{background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:12px}.fd-words b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:17px;color:#0077A8;line-height:1.25}.fd-words span{font-size:13px;color:#5C6B7A}
+.fd-faq details{background:#fff;border:1px solid #E2E8F0;border-radius:14px;margin:0 0 10px;padding:0 18px}
+.fd-faq summary{cursor:pointer;font-weight:700;color:#1A2332;padding:16px 26px 16px 0;list-style:none;position:relative;font-size:16px}.fd-faq summary::-webkit-details-marker{display:none}
+.fd-faq summary::after{content:'+';position:absolute;right:0;top:12px;font-size:22px;color:#0077A8}.fd-faq details[open] summary::after{content:'–'}
+.fd-faq p{margin:0 0 16px;font-size:15px;line-height:1.65}
+@media(max-width:700px){.ka{border-radius:16px;padding:20px 18px}.ka-g{grid-template-columns:1fr}.ka-g div{display:flex;gap:12px;align-items:baseline}.ka-g b{font-size:22px;min-width:76px}
+.h-by .dot,.h-by span:last-child{display:none}
+.toc3 div{padding:0 14px 14px;grid-template-columns:1fr;gap:6px}.toc3 a{font-size:14px}
+.fd-cal{grid-template-columns:1fr}.fd-lw{grid-template-columns:1fr 1fr}.fd-school{grid-template-columns:1fr}.fd-links{grid-template-columns:1fr}.fd-isl{grid-template-columns:1fr}.fd-words{grid-template-columns:1fr 1fr}.fd-ev{padding:16px 16px 4px}.fd-ev h2{font-size:21px}}
+.wt{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #E2E8F0;border-radius:16px;overflow:hidden;font-size:15px;margin:0}
+.wt th{background:#534AB7;color:#fff;text-align:left;padding:12px 14px;font-size:13px;letter-spacing:.6px;text-transform:uppercase}
+.wt td{padding:11px 14px;border-top:1px solid #EEF2F6;background:#fff}.wt tr:nth-child(even) td{background:#F8F7FD}
+.wt td:first-child a,.wt td:first-child strong{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:#1A2332;font-weight:700;text-decoration:none}
+.wt td:first-child a{border-bottom:2px solid #C9C4F0}.wt td:nth-child(2){color:#534AB7;font-weight:600;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 30px}.chips a{background:#F1EFFC;border:1px solid #D9D5F5;color:#3C3489;font-weight:600;font-size:14px;padding:7px 14px;border-radius:100px;text-decoration:none}.chips a:hover{background:#E4E0FA}
+.chips-t{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#534AB7;margin:0 0 -6px!important}
+.vb{background:#F8FAFC;border-radius:16px 16px 16px 4px;padding:14px 18px;border:1px solid #E2E8F0;margin:10px 0 14px;max-width:520px;position:relative}
+.vb::before{content:'💬';position:absolute;right:14px;top:12px;font-size:16px;opacity:.6}
+.vb p:first-child{font-size:16px;font-style:italic;color:#1A2332;margin:0 0 4px}.vb p:last-child{font-size:13.5px;color:#5C6B7A;margin:0}
+.vb.neg{border-color:#F6C7BE;background:#FFF6F4}
+.wh-card{border-radius:14px!important;border-top:4px solid #534AB7!important}
+@media(max-width:700px){.wt{font-size:14px}.wt td,.wt th{padding:10px}}
+</style>
+<style>.toc3 div{counter-reset:t}.toc3 a{counter-increment:t}.toc3 a b::before{content:counter(t)}</style>
 <style>footer p a{text-decoration:underline}</style>
 </head>
 <body>
@@ -228,42 +310,35 @@ article tr:nth-child(even) td{background:#F8FAFC}
   </div>
 </nav>
 
-<div class="hero" style="background:linear-gradient(135deg,#E8604C 0%,#C2410C 40%,#1A2332 100%)">
-  <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; Gefeliciteerd in het Papiaments</div>
+<div class="hero" style="background:linear-gradient(135deg,#E8604C 0%,#C2410C 45%,#1A2332 100%)">
+  <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; Gefeliciteerd</div>
   <div class="hero-tag">Zinnen</div>
   <h1>Gefeliciteerd in het Papiaments</h1>
-  <p>Zo feliciteer je iemand op Kòrsou: met uitspraak, voor een verjaardag, een diploma, een huwelijk of een baby</p>
-  <div class="hero-meta">29 december 2026 &middot; 4 min lezen &middot; Door Riley en Mirjela, van Kòrsou</div>
+  <p>Zo feliciteer je iemand op Kòrsou: met uitspraak, voor een verjaardag, een diploma, een huwelijk of een baby.</p>
+  <div class="h-by"><span class="av">R</span><span class="av av2">M</span><span>Door <b>Riley en Mirjela</b>, twee locals van Kòrsou</span><span class="dot">&bull;</span><span>29 december 2026</span></div>
 </div>
 
 <article role="main" data-dsu-ab="1" data-dsu-onderwerp="pabien" data-dsu-title="&#128172; Elke dinsdagavond een woord dat locals echt gebruiken" data-dsu-sub="Met uitspraak en een voorbeeldzin, van Riley en Mirjela uit Kòrsou. Plus direct onze gratis woordenlijst met 250+ woorden.">
+
+<div class="ka"><p class="ka-l">Kort antwoord</p><div class="ka-g"><div><b>Pabien!</b><span>gefeliciteerd (pa-bie-EN)</span></div><div><b>Masha pabien!</b><span>van harte gefeliciteerd</span></div><div><b>Hopi aña mas pa bin!</b><span>nog vele jaren</span></div></div><p>Feliciteer je iemand met iets, dan zeg je <b>Pabien ku...</b>, bijvoorbeeld <b>Pabien ku bo diploma!</b> Verjaardag is <b>kumpleaños</b>.</p></div>
 
 <p><strong>Gefeliciteerd in het Papiaments is Pabien!</strong> Je spreekt het uit als <strong>pa-bie-EN</strong>. Wil je het extra hartelijk zeggen, dan zeg je <strong>Masha pabien!</strong>: van harte gefeliciteerd. En bij een verjaardag wens je iemand <strong>Hopi aña mas pa bin!</strong>, nog vele jaren.</p>
 
 <p>Pabien hoor je op Kòrsou bij elke verjaardag, maar ook bij een diploma, een nieuwe baan, een huwelijk of een baby. Hieronder vind je alle zinnen die je nodig hebt, wat je op een kaartje of in een appje schrijft, en wat je terugzegt.</p>
 
-<div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:18px 22px;margin:0 0 28px">
-  <p style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#5C6B7A;margin-bottom:10px">Inhoudsopgave</p>
-  <ol style="margin:0 0 0 18px;padding:0">
-    <li style="margin-bottom:6px"><a href="#kort" style="color:#006A96;text-decoration:none;font-size:14px">Gefeliciteerd in het kort</a></li>
-    <li style="margin-bottom:6px"><a href="#verjaardag" style="color:#006A96;text-decoration:none;font-size:14px">Gefeliciteerd met je verjaardag</a></li>
-    <li style="margin-bottom:6px"><a href="#met" style="color:#006A96;text-decoration:none;font-size:14px">Gefeliciteerd met je diploma, huwelijk of baby</a></li>
-    <li style="margin-bottom:6px"><a href="#kaartje" style="color:#006A96;text-decoration:none;font-size:14px">Wat schrijf je op een kaartje of in een appje?</a></li>
-    <li style="margin-bottom:6px"><a href="#terug" style="color:#006A96;text-decoration:none;font-size:14px">Wat zeg je terug?</a></li>
-    <li style="margin-bottom:6px"><a href="#lied" style="color:#006A96;text-decoration:none;font-size:14px">Wat zingen ze bij een verjaardag?</a></li>
-    <li style="margin-bottom:6px"><a href="#faq" style="color:#006A96;text-decoration:none;font-size:14px">Veelgestelde vragen</a></li>
-  </ol>
-</div>
+<details class="toc3"><summary><span>📖 In dit artikel</span><em>7 onderdelen</em></summary><div><a href="#kort"><b></b>Gefeliciteerd in het kort</a><a href="#verjaardag"><b></b>Gefeliciteerd met je verjaardag</a><a href="#met"><b></b>Gefeliciteerd met je diploma, huwelijk of baby</a><a href="#kaartje"><b></b>Wat schrijf je op een kaartje of in een appje?</a><a href="#terug"><b></b>Wat zeg je terug?</a><a href="#lied"><b></b>Wat zingen ze bij een verjaardag?</a><a href="#faq"><b></b>Veelgestelde vragen</a></div></details>
 
 <h2 id="kort">Gefeliciteerd in het kort</h2>
 
-<table class="phr">
-  <tr><th>Papiaments</th><th>Uitspraak</th><th>Betekenis</th></tr>
-  <tr><td>Pabien!</td><td>pa-bie-EN</td><td>Gefeliciteerd!</td></tr>
-  <tr><td>Masha pabien!</td><td>MA-sja pa-bie-EN</td><td>Van harte gefeliciteerd!</td></tr>
-  <tr><td>Hopi aña mas pa bin!</td><td>HO-pie A-nja mas pa BIN</td><td>Nog vele jaren!</td></tr>
-  <tr><td>Kumpleaños</td><td>koem-ple-A-njos</td><td>Verjaardag</td></tr>
-</table>
+<div style="overflow-x:auto;margin:0 0 24px"><table class="wt">
+  <thead><tr><th>Papiaments</th><th>Uitspraak</th><th>Betekenis</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Pabien!</strong></td><td>pa-bie-EN</td><td>Gefeliciteerd!</td></tr>
+    <tr><td><strong>Masha pabien!</strong></td><td>MA-sja pa-bie-EN</td><td>Van harte gefeliciteerd!</td></tr>
+    <tr><td><strong>Hopi aña mas pa bin!</strong></td><td>HO-pie A-nja mas pa BIN</td><td>Nog vele jaren!</td></tr>
+    <tr><td><strong>Kumpleaños</strong></td><td>koem-ple-A-njos</td><td>Verjaardag</td></tr>
+  </tbody>
+</table></div>
 
 <p>Het woord <em>masha</em> ken je misschien al van <a href="/blog/wat-betekent-masha-danki" style="color:#006A96;text-decoration:underline">masha danki</a>, heel erg bedankt. Het maakt alles sterker: masha pabien is dus "heel erg gefeliciteerd". Let bij <em>aña</em> op de ñ: je zegt A-nja, niet "ana".</p>
 
@@ -273,16 +348,18 @@ article tr:nth-child(even) td{background:#F8FAFC}
 
 <p>Bij een verjaardag begin je met <strong>Pabien!</strong> en wens je daarna een lang leven. Daarvoor zijn er twee bekende zinnen:</p>
 
-<table class="phr">
-  <tr><th>Papiaments</th><th>Uitspraak</th><th>Betekenis</th></tr>
-  <tr><td>Pabien, hopi aña mas di bida!</td><td>pa-bie-EN, HO-pie A-nja mas die BIE-da</td><td>Gefeliciteerd, nog vele levensjaren!</td></tr>
-  <tr><td>Hopi aña mas pa bin!</td><td>HO-pie A-nja mas pa BIN</td><td>Nog vele jaren (die nog komen)!</td></tr>
-  <tr><td>Mi ta deseá bo un felis kumpleaños.</td><td>mie ta de-se-JA bo oen fe-LIES koem-ple-A-njos</td><td>Ik wens je een fijne verjaardag.</td></tr>
-</table>
+<div style="overflow-x:auto;margin:0 0 24px"><table class="wt">
+  <thead><tr><th>Papiaments</th><th>Uitspraak</th><th>Betekenis</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Pabien, hopi aña mas di bida!</strong></td><td>pa-bie-EN, HO-pie A-nja mas die BIE-da</td><td>Gefeliciteerd, nog vele levensjaren!</td></tr>
+    <tr><td><strong>Hopi aña mas pa bin!</strong></td><td>HO-pie A-nja mas pa BIN</td><td>Nog vele jaren (die nog komen)!</td></tr>
+    <tr><td><strong>Mi ta deseá bo un felis kumpleaños.</strong></td><td>mie ta de-se-JA bo oen fe-LIES koem-ple-A-njos</td><td>Ik wens je een fijne verjaardag.</td></tr>
+  </tbody>
+</table></div>
 
-<div style="background:#F8FAFC;border-radius:10px;padding:14px 18px;border-left:4px solid #0077A8;margin:10px 0 20px">
-  <p style="font-size:15px;font-style:italic;color:#1A2332;margin:0 0 4px"><strong>Masha pabien! Hopi aña mas pa bin!</strong></p>
-  <p style="font-size:13px;color:#5C6B7A;margin:0">Van harte gefeliciteerd! Nog vele jaren!</p>
+<div class="vb">
+  <p><strong>Masha pabien! Hopi aña mas pa bin!</strong></p>
+  <p>Van harte gefeliciteerd! Nog vele jaren!</p>
 </div>
 
 <p>Verjaardag zelf is <strong>kumpleaños</strong>. Je vindt het ook in onze <a href="/papiaments-vertalen" style="color:#006A96;text-decoration:underline">Papiaments vertaler</a>, samen met andere woorden over familie.</p>
@@ -291,12 +368,14 @@ article tr:nth-child(even) td{background:#F8FAFC}
 
 <p>Wil je zeggen waarmee je iemand feliciteert, dan zet je <strong>ku</strong> (met) achter pabien. Op Kòrsou en Bonaire schrijf je <em>ku</em>, op Aruba schrijven ze <em>cu</em>.</p>
 
-<table class="phr">
-  <tr><th>Papiaments</th><th>Uitspraak</th><th>Betekenis</th></tr>
-  <tr><td>Pabien ku bo diploma!</td><td>pa-bie-EN koe bo die-PLO-ma</td><td>Gefeliciteerd met je diploma!</td></tr>
-  <tr><td>Pabien ku boso matrimonio!</td><td>pa-bie-EN koe BO-so ma-trie-MO-nie-jo</td><td>Gefeliciteerd met jullie huwelijk!</td></tr>
-  <tr><td>Pabien ku e baby!</td><td>pa-bie-EN koe e BEE-bie</td><td>Gefeliciteerd met de baby!</td></tr>
-</table>
+<div style="overflow-x:auto;margin:0 0 24px"><table class="wt">
+  <thead><tr><th>Papiaments</th><th>Uitspraak</th><th>Betekenis</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Pabien ku bo diploma!</strong></td><td>pa-bie-EN koe bo die-PLO-ma</td><td>Gefeliciteerd met je diploma!</td></tr>
+    <tr><td><strong>Pabien ku boso matrimonio!</strong></td><td>pa-bie-EN koe BO-so ma-trie-MO-nie-jo</td><td>Gefeliciteerd met jullie huwelijk!</td></tr>
+    <tr><td><strong>Pabien ku e baby!</strong></td><td>pa-bie-EN koe e BEE-bie</td><td>Gefeliciteerd met de baby!</td></tr>
+  </tbody>
+</table></div>
 
 <p>Let op het verschil tussen <strong>bo</strong> (jij, je) en <strong>boso</strong> (jullie). Feliciteer je een stel of een gezin, dan gebruik je boso.</p>
 
@@ -304,17 +383,17 @@ article tr:nth-child(even) td{background:#F8FAFC}
 
 <p>Een kort berichtje in het Papiaments wordt altijd gewaardeerd, zeker door familie op het eiland. Kies er een:</p>
 
-<div style="background:#F8FAFC;border-radius:10px;padding:14px 18px;border-left:4px solid #0077A8;margin:10px 0 20px">
-  <p style="font-size:15px;font-style:italic;color:#1A2332;margin:0 0 4px"><strong>Pabien! Hopi aña mas pa bin!</strong></p>
-  <p style="font-size:13px;color:#5C6B7A;margin:0">Gefeliciteerd! Nog vele jaren!</p>
+<div class="vb">
+  <p><strong>Pabien! Hopi aña mas pa bin!</strong></p>
+  <p>Gefeliciteerd! Nog vele jaren!</p>
 </div>
-<div style="background:#F8FAFC;border-radius:10px;padding:14px 18px;border-left:4px solid #0077A8;margin:10px 0 20px">
-  <p style="font-size:15px;font-style:italic;color:#1A2332;margin:0 0 4px"><strong>Masha pabien! Mi ta deseá bo un felis kumpleaños.</strong></p>
-  <p style="font-size:13px;color:#5C6B7A;margin:0">Van harte gefeliciteerd! Ik wens je een fijne verjaardag.</p>
+<div class="vb">
+  <p><strong>Masha pabien! Mi ta deseá bo un felis kumpleaños.</strong></p>
+  <p>Van harte gefeliciteerd! Ik wens je een fijne verjaardag.</p>
 </div>
-<div style="background:#F8FAFC;border-radius:10px;padding:14px 18px;border-left:4px solid #0077A8;margin:10px 0 20px">
-  <p style="font-size:15px;font-style:italic;color:#1A2332;margin:0 0 4px"><strong>Pabien, hopi aña mas di bida!</strong></p>
-  <p style="font-size:13px;color:#5C6B7A;margin:0">Gefeliciteerd, nog vele levensjaren!</p>
+<div class="vb">
+  <p><strong>Pabien, hopi aña mas di bida!</strong></p>
+  <p>Gefeliciteerd, nog vele levensjaren!</p>
 </div>
 
 <div class="tip"><b>TIP VAN EEN LOCAL</b><p>Zet er een hartje of een "dushi" achter, dan klinkt het meteen persoonlijk. Pabien dushi! is gefeliciteerd, schat.</p></div>
@@ -323,9 +402,9 @@ article tr:nth-child(even) td{background:#F8FAFC}
 
 <p>Word je zelf gefeliciteerd? Dan zeg je gewoon <strong>Danki!</strong> (dank je) of <strong>Masha danki!</strong> (heel erg bedankt). Uitspraak: DAN-kie en MA-sja DAN-kie.</p>
 
-<div style="background:#F8FAFC;border-radius:10px;padding:14px 18px;border-left:4px solid #0077A8;margin:10px 0 20px">
-  <p style="font-size:15px;font-style:italic;color:#1A2332;margin:0 0 4px"><strong>Pabien, hopi aña mas pa bin!<br>Masha danki!</strong></p>
-  <p style="font-size:13px;color:#5C6B7A;margin:0">Gefeliciteerd, nog vele jaren!<br>Heel erg bedankt!</p>
+<div class="vb">
+  <p><strong>Pabien, hopi aña mas pa bin!<br>Masha danki!</strong></p>
+  <p>Gefeliciteerd, nog vele jaren!<br>Heel erg bedankt!</p>
 </div>
 
 <h2 id="lied">Wat zingen ze bij een verjaardag?</h2>
@@ -340,23 +419,7 @@ article tr:nth-child(even) td{background:#F8FAFC}
 
 <h2 id="faq">Veelgestelde vragen</h2>
 
-<h3>Hoe zeg je gefeliciteerd in het Papiaments?</h3>
-<p>Gefeliciteerd is Pabien! Je spreekt het uit als pa-bie-EN. Van harte gefeliciteerd is Masha pabien!</p>
-
-<h3>Hoe zeg je gefeliciteerd met je verjaardag in het Papiaments?</h3>
-<p>Je zegt Pabien! en daarna Hopi aña mas pa bin! (nog vele jaren). Wil je iemand een fijne verjaardag wensen, dan zeg je Mi ta deseá bo un felis kumpleaños.</p>
-
-<h3>Wat is het verschil tussen pabien en masha pabien?</h3>
-<p>Pabien is gefeliciteerd. Met masha erbij maak je het sterker: masha pabien is van harte gefeliciteerd, net zoals masha danki heel erg bedankt is.</p>
-
-<h3>Hoe zeg je verjaardag in het Papiaments?</h3>
-<p>Verjaardag is kumpleaños, uitgesproken als koem-ple-A-njos.</p>
-
-<h3>Wat zingen ze op Curaçao bij een verjaardag?</h3>
-<p>Meestal gewoon Happy Birthday to You in het Engels, of de Spaanse versie op dezelfde melodie. Een eigen Papiamentse versie zingen de meeste families niet.</p>
-
-<h3>Hoe schrijf je met in het Papiaments, ku of cu?</h3>
-<p>Op Curaçao en Bonaire schrijf je ku, bijvoorbeeld Pabien ku bo diploma! Op Aruba schrijven ze cu.</p>
+<div class="fd-faq"><details><summary>Hoe zeg je gefeliciteerd in het Papiaments?</summary><p>Gefeliciteerd is Pabien! Je spreekt het uit als pa-bie-EN. Van harte gefeliciteerd is Masha pabien!</p></details><details><summary>Hoe zeg je gefeliciteerd met je verjaardag in het Papiaments?</summary><p>Je zegt Pabien! en daarna Hopi aña mas pa bin! (nog vele jaren). Wil je iemand een fijne verjaardag wensen, dan zeg je Mi ta deseá bo un felis kumpleaños.</p></details><details><summary>Wat is het verschil tussen pabien en masha pabien?</summary><p>Pabien is gefeliciteerd. Met masha erbij maak je het sterker: masha pabien is van harte gefeliciteerd, net zoals masha danki heel erg bedankt is.</p></details><details><summary>Hoe zeg je verjaardag in het Papiaments?</summary><p>Verjaardag is kumpleaños, uitgesproken als koem-ple-A-njos.</p></details><details><summary>Wat zingen ze op Curaçao bij een verjaardag?</summary><p>Meestal gewoon Happy Birthday to You in het Engels, of de Spaanse versie op dezelfde melodie. Een eigen Papiamentse versie zingen de meeste families niet.</p></details><details><summary>Hoe schrijf je met in het Papiaments, ku of cu?</summary><p>Op Curaçao en Bonaire schrijf je ku, bijvoorbeeld Pabien ku bo diploma! Op Aruba schrijven ze cu.</p></details></div>
 
 <div class="lees-ook">
   <h4 aria-level="3">Lees ook</h4>
