@@ -16,7 +16,7 @@
     var at = email.lastIndexOf('@'); if (at < 1) return null;
     var lok = email.slice(0, at), dom = email.slice(at + 1).toLowerCase();
     if (DOMS.indexOf(dom) > -1) return null;
-    var t = dom.replace(/\.(con|cmo|ocm|vom|xom|co)$/, '.com').replace(/\.(nll|nk|bl|ml)$/, '.nl');
+    var t = dom.replace(/\.(con|cmo|ocm|vom|von|xom|cpm|coom|co)$/, '.com').replace(/\.(nll|nk|bl|ml)$/, '.nl');
     if (t !== dom && DOMS.indexOf(t) > -1) return { fix: lok + '@' + t };
     var best = null, bd = 9;
     var naam = t.split('.')[0], tld = t.slice(naam.length);

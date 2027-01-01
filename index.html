@@ -547,7 +547,7 @@ button{font-family:'DM Sans','DM Fallback',sans-serif}
 }
 </script>
 <link rel="stylesheet" href="/nav.css">
-<script src="/mailcheck.js?v=1" defer></script>
+<script src="/mailcheck.js?v=2" defer></script>
 <script src="/nav.js" defer></script>
 <script src="/progress.js?v=1" defer></script>
 </head>
@@ -679,6 +679,7 @@ button{font-family:'DM Sans','DM Fallback',sans-serif}
     <p style="margin:0 auto 14px;text-align:center;font-size:14px;font-weight:700;color:#F4A236">&#127796; Al ruim <span id="lezers">660</span> mensen krijgen onze eilandtips</p>
     <div class="email-form">
       <input type="email" id="email-input" placeholder="Vul je e-mail in" required>
+      <input type="text" name="website" class="hp-w" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <button onclick="handleSignup(this)">Start gratis</button>
     </div>
     <div id="signup-msg" class="signup-msg" style="margin-top:14px;font-size:13px;color:rgba(255,255,255,0.5)"></div>
@@ -817,6 +818,7 @@ button{font-family:'DM Sans','DM Fallback',sans-serif}
     <p style="margin-bottom:24px">Meld je gratis aan, krijg direct de woordenlijst met 250+ woorden en ga meteen door naar les 1.</p>
     <div class="email-form">
       <input type="email" id="email-input-2" placeholder="Vul je e-mail in" required aria-label="E-mailadres">
+      <input type="text" name="website" class="hp-w" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <button onclick="handleSignup(this)">Start gratis</button>
     </div>
     <div class="signup-msg" style="margin-top:14px;font-size:13px;color:rgba(255,255,255,0.5)"></div>
@@ -888,6 +890,7 @@ button{font-family:'DM Sans','DM Fallback',sans-serif}
 </script>
 
 <script>
+window.dpT0 = Date.now();
 function handleSignup(el) {
   var box = (el && el.closest) ? el.closest('section') : document.getElementById('signup');
   var email = box.querySelector('input[type=email]').value.trim();
@@ -917,6 +920,9 @@ function handleSignup(el) {
     return;
   }
 
+  /* Botfilter: onzichtbaar veld ingevuld of binnen 2 seconden verstuurd: niets versturen */
+  var hp = box.querySelector('.hp-w');
+  var bot = (hp && hp.value) || (Date.now() - (window.dpT0 || 0) < 2000);
   try { localStorage.setItem('dp_signed_up', '1'); } catch (e) {}
   msg.style.color = 'rgba(255,255,255,0.7)';
   msg.textContent = 'Even geduld...';
@@ -954,6 +960,7 @@ function handleSignup(el) {
     msg.parentNode.insertBefore(w, msg.nextSibling);
   }
 
+  if (bot) { door(); return; }
   fetch('https://dushi-papiamentu-cert.sahadataly.workers.dev', {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},

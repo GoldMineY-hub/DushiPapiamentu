@@ -2,6 +2,7 @@
 (function () {
   var ENDPOINT = 'https://dushi-papiamentu-cert.sahadataly.workers.dev';
   var LEZERS = 660; /* LEZERS: wordt dagelijks bijgewerkt */
+  var T0 = Date.now();
   var PRIV = 'Gratis. Afmelden kan altijd. Lees onze <a href="/privacy">privacyverklaring</a>.';
 
   function done() {
@@ -33,6 +34,7 @@
         '<p class="dsu-s">Van twee locals van K&ograve;rsou. Je begint meteen met les 1.</p>' +
         '<form class="dsu-f" novalidate>' +
         '<input type="email" name="email" placeholder="Je e-mailadres" autocomplete="email" aria-label="E-mailadres" required>' +
+        '<input type="text" name="website" class="hp-w" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">' +
         '<button type="submit">Start gratis</button>' +
         '</form><div class="dsu-m" role="status"></div><p class="dsu-p">' + PRIV + '</p>';
       d.querySelector('form').addEventListener('submit', submit);
@@ -91,6 +93,7 @@
       '<p class="dsu-n">&#127796; Al ruim <b>' + LEZERS + '</b> mensen krijgen onze eilandtips</p>' +
       '<form class="dsu-f" novalidate>' +
       '<input type="email" name="email" placeholder="Je e-mailadres" autocomplete="email" aria-label="E-mailadres" required>' +
+        '<input type="text" name="website" class="hp-w" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">' +
       '<button type="submit">' + (nieuw ? 'Start gratis' : (kind === 'mid' ? 'Aanmelden' : 'Ja, stuur me de tips')) + '</button>' +
       '</form><div class="dsu-m" role="status"></div><p class="dsu-p">' + PRIV + '</p>' +
       (location.pathname.indexOf('/eilandtips') === 0 ? '' : '<p class="dsu-p dsu-vb">Benieuwd hoe een eilandtip eruitziet? <a href="/eilandtips/bij-antillianen-thuis">Lees een voorbeeld</a></p>');
@@ -168,7 +171,7 @@
     var at = email.lastIndexOf('@'); if (at < 1) return null;
     var lok = email.slice(0, at), dom = email.slice(at + 1).toLowerCase();
     if (DOMS.indexOf(dom) > -1) return null;
-    var t = dom.replace(/\.(con|cmo|ocm|vom|xom|co)$/, '.com').replace(/\.(nll|nk|bl|ml)$/, '.nl');
+    var t = dom.replace(/\.(con|cmo|ocm|vom|von|xom|cpm|coom|co)$/, '.com').replace(/\.(nll|nk|bl|ml)$/, '.nl');
     if (t !== dom && DOMS.indexOf(t) > -1) return { fix: lok + '@' + t };
     var best = null, bd = 9;
     var naam = t.split('.')[0], tld = t.slice(naam.length);
@@ -210,6 +213,8 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { m.textContent = 'Vul een geldig e-mailadres in.'; return; }
     var chk = f.getAttribute('data-ok') === email ? null : mailCheck(email);
     if (chk) { vraagCheck(f, m, email, chk, function () { f.requestSubmit ? f.requestSubmit() : submit({ preventDefault: function () {}, target: f }); }); return; }
+    /* Botfilter: onzichtbaar veld ingevuld of binnen 2 seconden na laden verstuurd: niets versturen */
+    if ((f.website && f.website.value) || Date.now() - T0 < 2000) { okAll(); return; }
     b.disabled = true; m.textContent = 'Even geduld...';
     fetch(ENDPOINT, {
       method: 'POST',
